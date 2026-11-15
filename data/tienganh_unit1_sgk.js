@@ -4,6 +4,21 @@
  * PDF trang 10–19 (tương ứng trang in trong sách 8–17).
  * Không bao gồm bài nghe (audio tracks) hoặc hoạt động nói trên lớp.
  */
+const U1_GETTING_STARTED_DIALOGUE = `<div class="rounded-xl bg-slate-50 border border-slate-200 p-4 text-sm leading-relaxed space-y-1.5">
+  <div class="font-extrabold text-indigo-700 text-xs uppercase tracking-wider mb-1">Getting Started • Dialogue: I’m keen on doing DIY (do-it-yourself).</div>
+  <div><strong>Tom:</strong> Hi, Trang. Surprised to see you. What brings you here?</div>
+  <div><strong>Trang:</strong> Oh, hello Tom. I’m looking for a knitting kit.</div>
+  <div><strong>Tom:</strong> A knitting kit? I didn’t know you like knitting.</div>
+  <div><strong>Trang:</strong> Actually, I’m keen on many DIY activities. In my leisure time, I love knitting, building dollhouses, and making paper flowers.</div>
+  <div><strong>Tom:</strong> I see. So, you like spending time on your own.</div>
+  <div><strong>Trang:</strong> Yeah. What do you do in your free time?</div>
+  <div><strong>Tom:</strong> I’m a bit different. I usually hang out with my friends. We go to the cinema, go cycling, or play sport in the park.</div>
+  <div><strong>Trang:</strong> You love spending free time with other people, don’t you?</div>
+  <div><strong>Tom:</strong> That’s right. By the way, would you like to go to the cinema with me and Mark this Sunday? There’s a new comedy at New World Cinema.</div>
+  <div><strong>Trang:</strong> Yes, I’d love to. Can I ask Mai to join us?</div>
+  <div><strong>Tom:</strong> Sure. Let’s meet outside the cinema at 9 a.m.</div>
+</div>`;
+
 const U1_THREE_TEENS_CONTEXT = `<div class="rounded-xl bg-slate-50 border border-slate-200 p-4 text-sm leading-relaxed">
   <strong>Sakura (Kyoto, Japan):</strong> “Origami is the art of paper folding. I love doing it on my own in my free time. With just some sheets of paper, I can create almost anything: flowers, birds, or fans. Doing origami helps me to relax.”<br><br>
   <strong>Eric (St. Gallen, Switzerland):</strong> “My home town has some famous ski resorts. I’m into snowboarding and usually go to a nearby ski resort with my parents at weekends. Snowboarding improves my overall health and balance.”<br><br>
@@ -15,6 +30,47 @@ const U1_TRANG_FAMILY_CONTEXT = `<div class="rounded-xl bg-slate-50 border borde
   At the weekend, we usually go for a bike ride. We cycle to some nearby villages to enjoy the fresh air. We take photos and look at them later. My big brother and I are also into cooking. My brother looks for easy recipes. After that, we prepare the ingredients and cook. Sometimes the food is good, but sometimes it isn’t; nevertheless, we love whatever we cook. The leisure activity I like the most is doing DIY projects with my mum. She teaches me to make my own dresses and doll clothes. On special occasions, we make special dresses together. Once I won the first prize in a costume contest at my school.
 </div>`;
 
+const U1_EMAIL_TEMPLATE_CONTEXT = `<div class="rounded-xl border border-sky-300 bg-white overflow-hidden shadow-xs text-sm">
+  <div class="bg-sky-600 text-white px-3 py-1.5 font-bold text-xs flex items-center justify-between">
+    <span>New Message</span><span>— ↗ ×</span>
+  </div>
+  <div class="px-3 py-1.5 border-b border-sky-100 text-xs text-slate-600 flex justify-between">
+    <span><strong>From:</strong></span><span class="text-slate-400">Cc Bcc</span>
+  </div>
+  <div class="px-3 py-1.5 border-b border-sky-100 text-xs text-slate-600"><strong>To:</strong></div>
+  <div class="px-3 py-1.5 border-b border-sky-100 text-xs text-sky-700 font-semibold">Subject: My free time</div>
+  <div class="p-3 space-y-2 text-slate-700 italic text-xs sm:text-sm leading-relaxed">
+    <div>Hi ________,</div>
+    <div>It’s nice to hear from you again.</div>
+    <div>Let me tell you about ________</div>
+    <div class="border-b border-dashed border-slate-200 h-2"></div>
+    <div class="border-b border-dashed border-slate-200 h-2"></div>
+    <div class="pt-1">Bye for now,</div>
+  </div>
+</div>`;
+
+const U1_LOOKING_BACK_ANN_CONTEXT = `<div class="rounded-xl bg-violet-50/70 border border-violet-200 p-4 text-sm leading-relaxed space-y-2">
+  <div class="font-extrabold text-violet-800 text-xs uppercase tracking-wider">Looking Back (Ex 4) • Complete the passage using the verbs &amp; pictures</div>
+  <p>
+    Ann is my best friend. She usually has free time at the weekend. She enjoys
+    <img src="assets/sgk_u1/u1_lb_1.png" alt="Picture 1" class="inline-block h-12 rounded-md border border-violet-200 align-middle mx-1" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_lb_1.png';" />
+    <strong>(1. ride)</strong> ________ at the riding club.
+    Sometimes, she likes
+    <img src="assets/sgk_u1/u1_lb_2.png" alt="Picture 2" class="inline-block h-12 rounded-md border border-violet-200 align-middle mx-1" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_lb_2.png';" />
+    <strong>(2. read)</strong> ________ or
+    <img src="assets/sgk_u1/u1_lb_3.png" alt="Picture 3" class="inline-block h-12 rounded-md border border-violet-200 align-middle mx-1" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_lb_3.png';" />
+    <strong>(3. message)</strong> ________.
+    She also loves
+    <img src="assets/sgk_u1/u1_lb_4.png" alt="Picture 4" class="inline-block h-12 rounded-md border border-violet-200 align-middle mx-1" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_lb_4.png';" />
+    <strong>(4. make)</strong> ________ and
+    <img src="assets/sgk_u1/u1_lb_5.png" alt="Picture 5" class="inline-block h-12 rounded-md border border-violet-200 align-middle mx-1" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_lb_5.png';" />
+    <strong>(5. knit)</strong> ________.
+    However, there is one thing she doesn’t like doing in her free time. She dislikes
+    <img src="assets/sgk_u1/u1_lb_6.png" alt="Picture 6" class="inline-block h-12 rounded-md border border-violet-200 align-middle mx-1" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_lb_6.png';" />
+    <strong>(6. play)</strong> ________.
+  </p>
+</div>`;
+
 window.ENGLISH_UNIT1_SGK_DATABASE = [
   // ==========================================================
   // GETTING STARTED (Book pp. 8–9 / PDF pp. 10–11)
@@ -22,6 +78,7 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_vocab_1', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [10, 11],
     questionText: 'In the Getting Started dialogue, Trang tells Tom she loves knitting, building dollhouses, and making paper flowers. Which phrase describes all of these activities?',
+    readingContext: U1_GETTING_STARTED_DIALOGUE,
     options: [
       { text: 'doing DIY', isCorrect: true }, { text: 'doing puzzles', isCorrect: false },
       { text: 'surfing the net', isCorrect: false }, { text: 'messaging friends', isCorrect: false }
@@ -30,6 +87,7 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_vocab_20', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [10, 11],
     questionText: 'Complete the sentence from Getting Started (Ex 2): Trang is looking for a ________.',
+    readingContext: U1_GETTING_STARTED_DIALOGUE,
     options: [
       { text: 'knitting kit', isCorrect: true }, { text: 'cooking recipe', isCorrect: false },
       { text: 'football match', isCorrect: false }, { text: 'film ticket', isCorrect: false }
@@ -38,6 +96,7 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_vocab_21', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [10, 11],
     questionText: 'Complete the sentence from Getting Started (Ex 2): She likes doing DIY in her ________.',
+    readingContext: U1_GETTING_STARTED_DIALOGUE,
     options: [
       { text: 'leisure time', isCorrect: true }, { text: 'school time', isCorrect: false },
       { text: 'lunch break', isCorrect: false }, { text: 'office hours', isCorrect: false }
@@ -46,6 +105,7 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_vocab_22', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [10, 11],
     questionText: 'Complete the sentence from Getting Started (Ex 2): Tom loves spending his free time with ________.',
+    readingContext: U1_GETTING_STARTED_DIALOGUE,
     options: [
       { text: 'other people / his friends', isCorrect: true }, { text: 'only his dolls', isCorrect: false },
       { text: 'nobody at all', isCorrect: false }, { text: 'only his teachers', isCorrect: false }
@@ -54,6 +114,7 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_vocab_23', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [10, 11],
     questionText: 'Complete the sentence from Getting Started (Ex 2): Tom and his friends usually ________ together.',
+    readingContext: U1_GETTING_STARTED_DIALOGUE,
     options: [
       { text: 'hang out', isCorrect: true }, { text: 'stay alone', isCorrect: false },
       { text: 'knit scarves', isCorrect: false }, { text: 'fold paper', isCorrect: false }
@@ -62,30 +123,54 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_vocab_24', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [10, 11],
     questionText: 'Complete the sentence from Getting Started (Ex 2): Tom, Mark, Trang, and Mai are going to see a comedy this ________.',
+    readingContext: U1_GETTING_STARTED_DIALOGUE,
     options: [
       { text: 'Sunday', isCorrect: true }, { text: 'Monday', isCorrect: false },
       { text: 'Friday', isCorrect: false }, { text: 'Tuesday', isCorrect: false }
     ], explanation: 'Tom rủ Trang: <em>"Would you like to go to the cinema with me and Mark this Sunday?"</em> và Trang rủ thêm Mai.'
   },
   {
+    id: 'en_u1_vocab_32', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [11],
+    questionText: 'Look at pictures 1–6 in Getting Started (Ex 3). Match them with the correct leisure activities in order.',
+    visualComponent: `<div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+        <div class="bg-white p-1.5 rounded-lg border border-slate-200 text-center"><img src="assets/sgk_u1/u1_gs_pic1.png" alt="Pic 1" class="w-full h-24 object-cover rounded" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_gs_pic1.png';" /><div class="text-xs font-extrabold text-orange-600 mt-1">1</div></div>
+        <div class="bg-white p-1.5 rounded-lg border border-slate-200 text-center"><img src="assets/sgk_u1/u1_gs_pic2.png" alt="Pic 2" class="w-full h-24 object-cover rounded" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_gs_pic2.png';" /><div class="text-xs font-extrabold text-orange-600 mt-1">2</div></div>
+        <div class="bg-white p-1.5 rounded-lg border border-slate-200 text-center"><img src="assets/sgk_u1/u1_gs_pic3.png" alt="Pic 3" class="w-full h-24 object-cover rounded" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_gs_pic3.png';" /><div class="text-xs font-extrabold text-orange-600 mt-1">3</div></div>
+        <div class="bg-white p-1.5 rounded-lg border border-slate-200 text-center"><img src="assets/sgk_u1/u1_gs_pic4.png" alt="Pic 4" class="w-full h-24 object-cover rounded" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_gs_pic4.png';" /><div class="text-xs font-extrabold text-orange-600 mt-1">4</div></div>
+        <div class="bg-white p-1.5 rounded-lg border border-slate-200 text-center"><img src="assets/sgk_u1/u1_gs_pic5.png" alt="Pic 5" class="w-full h-24 object-cover rounded" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_gs_pic5.png';" /><div class="text-xs font-extrabold text-orange-600 mt-1">5</div></div>
+        <div class="bg-white p-1.5 rounded-lg border border-slate-200 text-center"><img src="assets/sgk_u1/u1_gs_pic6.png" alt="Pic 6" class="w-full h-24 object-cover rounded" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_gs_pic6.png';" /><div class="text-xs font-extrabold text-orange-600 mt-1">6</div></div>
+      </div>
+    </div>`,
+    options: [
+      { text: '1. messaging friends, 2. cooking, 3. playing sport, 4. doing puzzles, 5. doing DIY, 6. surfing the net', isCorrect: true },
+      { text: '1. surfing the net, 2. doing DIY, 3. doing puzzles, 4. playing sport, 5. cooking, 6. messaging friends', isCorrect: false },
+      { text: '1. messaging friends, 2. doing DIY, 3. playing sport, 4. cooking, 5. doing puzzles, 6. surfing the net', isCorrect: false },
+      { text: '1. doing puzzles, 2. cooking, 3. doing DIY, 4. messaging friends, 5. playing sport, 6. surfing the net', isCorrect: false }
+    ], explanation: 'Ex 3 trang 9 SGK (PDF tr. 11): 1. messaging friends, 2. cooking, 3. playing sport, 4. doing puzzles, 5. doing DIY, 6. surfing the net.'
+  },
+  {
     id: 'en_u1_vocab_2', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [11, 18],
-    questionText: 'Complete the sentence: Mai loves ________ online for about 30 minutes a day. She thinks puzzles are good for the brain.',
+    imageSrc: 'assets/sgk_u1/u1_gs_pic4.png',
+    questionText: 'Look at the picture and complete the sentence: Mai loves ________ online for about 30 minutes a day. She thinks puzzles are good for the brain.',
     options: [
       { text: 'doing puzzles', isCorrect: true }, { text: 'messaging friends', isCorrect: false },
       { text: 'watching a film', isCorrect: false }, { text: 'going for a walk', isCorrect: false }
-    ], explanation: 'Sách nêu puzzles có lợi cho trí nhớ và não bộ (Ex 4 trang 9 & Looking Back Ex 1 trang 16).'
+    ], explanation: 'Sách nêu puzzles có lợi cho trí nhớ và não bộ (Ex 3–4 trang 9 & Looking Back Ex 1 trang 16).'
   },
   {
     id: 'en_u1_vocab_3', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [11, 18],
-    questionText: 'Complete the sentence: ________ is a popular way for teens to spend their free time. Many of them send messages to each other every day.',
+    imageSrc: 'assets/sgk_u1/u1_gs_pic1.png',
+    questionText: 'Look at the picture and complete the sentence: ________ is a popular way for teens to spend their free time. Many of them send messages to each other every day.',
     options: [
       { text: 'Messaging friends', isCorrect: true }, { text: 'Doing origami', isCorrect: false },
       { text: 'Playing puzzles', isCorrect: false }, { text: 'Making sport', isCorrect: false }
-    ], explanation: '<em>Messaging friends</em> là nhắn tin cho bạn bè (Looking Back Ex 1 câu 3).'
+    ], explanation: '<em>Messaging friends</em> là nhắn tin cho bạn bè (Ex 3 trang 9 & Looking Back Ex 1 câu 3).'
   },
   {
     id: 'en_u1_vocab_4', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [11, 12, 15, 18],
-    questionText: 'Choose the correct verb to go with “badminton / football / sport”.',
+    imageSrc: 'assets/sgk_u1/u1_gs_pic3.png',
+    questionText: 'Look at the picture and choose the correct verb to go with “badminton / football / sport”.',
     options: [
       { text: 'play badminton / football / sport', isCorrect: true }, { text: 'do badminton / football / sport', isCorrect: false },
       { text: 'make badminton / football / sport', isCorrect: false }, { text: 'go badminton / football / sport', isCorrect: false }
@@ -93,7 +178,8 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   },
   {
     id: 'en_u1_vocab_5', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [11, 12, 18],
-    questionText: 'Choose the correct phrase that means “browsing websites on the Internet”.',
+    imageSrc: 'assets/sgk_u1/u1_gs_pic6.png',
+    questionText: 'Look at the picture and choose the correct phrase that means “browsing websites on the Internet”.',
     options: [
       { text: 'surf the net', isCorrect: true }, { text: 'ride the net', isCorrect: false },
       { text: 'do the net', isCorrect: false }, { text: 'make the net', isCorrect: false }
@@ -101,11 +187,12 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   },
   {
     id: 'en_u1_vocab_25', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [11, 16],
-    questionText: 'Which activity in Getting Started (Ex 3) involves preparing ingredients and making meals in the kitchen?',
+    imageSrc: 'assets/sgk_u1/u1_gs_pic2.png',
+    questionText: 'Look at the picture from Getting Started (Ex 3). Which activity involves preparing ingredients and making meals in the kitchen?',
     options: [
       { text: 'cooking', isCorrect: true }, { text: 'doing puzzles', isCorrect: false },
       { text: 'surfing the net', isCorrect: false }, { text: 'knitting', isCorrect: false }
-    ], explanation: '<em>Cooking</em> là một trong 6 hoạt động ở Ex 3 trang 9 SGK (PDF tr. 11).'
+    ], explanation: '<em>Cooking</em> là hình số 2 trong 6 hoạt động ở Ex 3 trang 9 SGK (PDF tr. 11).'
   },
   {
     id: 'en_u1_vocab_6', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [11, 15, 16, 18],
@@ -116,8 +203,22 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
     ], explanation: 'Trong bài đọc Skills 1, gia đình Trang thường <em>go for a bike ride</em> vào cuối tuần.'
   },
   {
+    id: 'en_u1_vocab_33', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [14],
+    questionText: 'Look at pictures a, b, and c in Communication (Ex 3). What is the activity in each picture?',
+    visualComponent: `<div class="flex flex-col items-center justify-center p-3 bg-slate-50 rounded-2xl border border-slate-200 max-w-md mx-auto">
+      <img src="assets/sgk_u1/u1_comm_ex3_abc.png" alt="Communication Ex 3 pictures a, b, c" class="max-h-72 object-contain rounded-xl shadow-sm" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_comm_ex3_abc.png';" />
+    </div>`,
+    options: [
+      { text: 'a. doing origami, b. playing badminton, c. snowboarding', isCorrect: true },
+      { text: 'a. knitting, b. cycling, c. surfing the net', isCorrect: false },
+      { text: 'a. cooking, b. playing badminton, c. doing DIY', isCorrect: false },
+      { text: 'a. doing origami, b. doing puzzles, c. riding a horse', isCorrect: false }
+    ], explanation: 'Communication Ex 3 trang 12 SGK: a. gấp giấy (<em>doing origami</em>), b. chơi cầu lông (<em>playing badminton</em>), c. trượt ván tuyết (<em>snowboarding</em>).'
+  },
+  {
     id: 'en_u1_vocab_7', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [14, 15],
-    questionText: 'Choose the activity that matches the definition: “the art of paper folding, creating flowers, birds, or fans”.',
+    imageSrc: 'assets/sgk_u1/u1_comm_a.png',
+    questionText: 'Look at the picture and choose the activity that matches the definition: “the art of paper folding, creating flowers, birds, or fans”.',
     options: [
       { text: 'doing origami', isCorrect: true }, { text: 'snowboarding', isCorrect: false },
       { text: 'doing judo', isCorrect: false }, { text: 'surfing the net', isCorrect: false }
@@ -125,19 +226,21 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   },
   {
     id: 'en_u1_vocab_8', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [14, 15],
-    questionText: 'According to Communication (Ex 4), which activity helps Eric improve his overall health and balance?',
+    imageSrc: 'assets/sgk_u1/u1_comm_c.png',
+    questionText: 'Look at the picture and answer: According to Communication (Ex 4), which activity helps Eric improve his overall health and balance?',
     options: [
       { text: 'snowboarding', isCorrect: true }, { text: 'doing origami', isCorrect: false },
       { text: 'doing puzzles', isCorrect: false }, { text: 'cooking', isCorrect: false }
-    ], explanation: 'Eric (Thụy Sĩ) nói trượt ván tuyết giúp cải thiện sức khỏe tổng thể và khả năng giữ thăng bằng.'
+    ], explanation: 'Eric (Thụy Sĩ) nói trượt ván tuyết (<em>snowboarding</em>) giúp cải thiện sức khỏe tổng thể và khả năng giữ thăng bằng.'
   },
   {
-    id: 'en_u1_vocab_9', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [15],
-    questionText: 'What does playing badminton help Lan improve and reduce?',
+    id: 'en_u1_vocab_9', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [14, 15],
+    imageSrc: 'assets/sgk_u1/u1_comm_b.png',
+    questionText: 'Look at the picture: What does playing badminton help Lan improve and reduce?',
     options: [
       { text: 'Muscle strength and stress', isCorrect: true }, { text: 'Memory and sleepiness', isCorrect: false },
       { text: 'Balance and hunger', isCorrect: false }, { text: 'Reading speed and worry', isCorrect: false }
-    ], explanation: 'Lan (Quảng Bình) cho biết cầu lông giúp tăng sức mạnh cơ bắp và giảm căng thẳng.'
+    ], explanation: 'Lan (Quảng Bình) cho biết chơi cầu lông (<em>playing badminton</em>) giúp tăng sức mạnh cơ bắp và giảm căng thẳng.'
   },
   {
     id: 'en_u1_vocab_10', exKey: 'vocabulary', exTitle: 'Từ vựng • Lợi ích hoạt động', sourcePages: [11],
@@ -150,6 +253,7 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_vocab_16', exKey: 'vocabulary', exTitle: 'Từ vựng • Lợi ích hoạt động', sourcePages: [10],
     questionText: 'In the Getting Started dialogue, what activity does Trang like and which expression does she use?',
+    readingContext: U1_GETTING_STARTED_DIALOGUE,
     options: [
       { text: 'Doing DIY — I’m keen on many DIY activities.', isCorrect: true }, { text: 'Cooking — I’m keen at cooking.', isCorrect: false },
       { text: 'Puzzles — I’m keen in puzzles.', isCorrect: false }, { text: 'Surfing the net — I’m keen of surfing the net.', isCorrect: false }
@@ -376,43 +480,48 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   },
   {
     id: 'en_u1_grammar_13', exKey: 'grammar', exTitle: 'Ngữ pháp • Động từ chỉ sở thích', sourcePages: [13],
-    questionText: 'Complete the sentence with the correct verb form (Ex 3.1): Mark ________ the net on his laptop in his free time. (like / surf)',
+    imageSrc: 'assets/sgk_u1/u1_acl2_pic1.png',
+    questionText: 'Look at the picture and complete the sentence (Ex 3.1): Mark ________ the net in his free time. (like)',
     options: [
       { text: 'likes surfing / likes to surf', isCorrect: true }, { text: 'like surfing', isCorrect: false },
       { text: 'likes surf', isCorrect: false }, { text: 'is like surfing', isCorrect: false }
-    ], explanation: 'Chủ ngữ ngôi 3 số ít <em>Mark</em> → <em>likes</em>; sau <em>like</em> dùng V-ing hoặc to-V.'
+    ], explanation: 'Hình 1: Mark đang lướt mạng (<em>surf the net</em>). Chủ ngữ ngôi 3 số ít <em>Mark</em> → <em>likes</em>; sau <em>like</em> dùng V-ing hoặc to-V.'
   },
   {
     id: 'en_u1_grammar_14', exKey: 'grammar', exTitle: 'Ngữ pháp • Động từ chỉ sở thích', sourcePages: [13],
-    questionText: 'Complete the sentence with the correct verb form (Ex 3.2): The girls ________ together. (enjoy / knit)',
+    imageSrc: 'assets/sgk_u1/u1_acl2_pic2.png',
+    questionText: 'Look at the picture and complete the sentence (Ex 3.2): The girls ________ together. (enjoy)',
     options: [
       { text: 'enjoy knitting', isCorrect: true }, { text: 'enjoys knitting', isCorrect: false },
-      { text: 'enjoy to knit', isCorrect: false }, { text: 'enjoy knit', isCorrect: false }
-    ], explanation: 'Chủ ngữ số nhiều <em>The girls</em> → <em>enjoy</em>; <em>enjoy</em> chỉ đi với V-ing (<em>knitting</em>).'
+      { text: 'enjoy to knit', isCorrect: false }, { text: 'enjoy cooking', isCorrect: false }
+    ], explanation: 'Hình 2: Hai bạn nữ đang đan len (<em>knit</em>). Chủ ngữ số nhiều <em>The girls</em> → <em>enjoy</em>; <em>enjoy</em> chỉ đi với V-ing (<em>knitting</em>).'
   },
   {
     id: 'en_u1_grammar_15', exKey: 'grammar', exTitle: 'Ngữ pháp • Động từ chỉ sở thích', sourcePages: [13],
-    questionText: 'Complete the sentence with the correct verb form (Ex 3.3): My cousin ________. (dislike / cook)',
+    imageSrc: 'assets/sgk_u1/u1_acl2_pic3.png',
+    questionText: 'Look at the picture and complete the sentence (Ex 3.3): My cousin ________. (dislike)',
     options: [
       { text: 'dislikes cooking', isCorrect: true }, { text: 'dislike cooking', isCorrect: false },
-      { text: 'dislikes to cook', isCorrect: false }, { text: 'dislikes cook', isCorrect: false }
-    ], explanation: 'Chủ ngữ <em>My cousin</em> → <em>dislikes</em>; <em>dislike</em> chỉ đi với V-ing (<em>cooking</em>).'
+      { text: 'dislikes to cook', isCorrect: false }, { text: 'dislikes knitting', isCorrect: false }
+    ], explanation: 'Hình 3: Em họ đội mũ đầu bếp với dụng cụ nấu ăn nhưng không vui → <em>cook</em>. Chủ ngữ <em>My cousin</em> → <em>dislikes</em>; <em>dislike</em> chỉ đi với V-ing (<em>cooking</em>).'
   },
   {
     id: 'en_u1_grammar_16', exKey: 'grammar', exTitle: 'Ngữ pháp • Động từ chỉ sở thích', sourcePages: [13],
-    questionText: 'Complete the sentence with the correct verb form (Ex 3.4): My father ________. (hate / go shopping)',
+    imageSrc: 'assets/sgk_u1/u1_acl2_pic4.png',
+    questionText: 'Look at the picture and complete the sentence (Ex 3.4): My father ________. (hate)',
     options: [
       { text: 'hates going shopping / hates to go shopping', isCorrect: true }, { text: 'hate going shopping', isCorrect: false },
-      { text: 'hates go shopping', isCorrect: false }, { text: 'hates went shopping', isCorrect: false }
-    ], explanation: 'Chủ ngữ <em>My father</em> → <em>hates</em>; sau <em>hate</em> dùng V-ing hoặc to-V.'
+      { text: 'hates go shopping', isCorrect: false }, { text: 'hates surfing the net', isCorrect: false }
+    ], explanation: 'Hình 4: Bố đang đẩy xe đi siêu thị mua sắm (<em>go shopping</em>). Chủ ngữ <em>My father</em> → <em>hates</em>; sau <em>hate</em> dùng V-ing hoặc to-V.'
   },
   {
     id: 'en_u1_grammar_17', exKey: 'grammar', exTitle: 'Ngữ pháp • Động từ chỉ sở thích', sourcePages: [13],
-    questionText: 'Complete the sentence with the correct verb form (Ex 3.5): Tom and his sister ________ puzzles together. (prefer / do)',
+    imageSrc: 'assets/sgk_u1/u1_acl2_pic5.png',
+    questionText: 'Look at the picture and complete the sentence (Ex 3.5): Tom and his sister ________ puzzles together. (prefer)',
     options: [
       { text: 'prefer doing / prefer to do', isCorrect: true }, { text: 'prefers doing', isCorrect: false },
       { text: 'prefer do', isCorrect: false }, { text: 'prefer to doing', isCorrect: false }
-    ], explanation: 'Chủ ngữ số nhiều <em>Tom and his sister</em> → <em>prefer</em>; sau <em>prefer</em> dùng V-ing hoặc to-V.'
+    ], explanation: 'Hình 5: Tom và em gái đang xếp hình (<em>do puzzles</em>). Chủ ngữ số nhiều <em>Tom and his sister</em> → <em>prefer</em>; sau <em>prefer</em> dùng V-ing hoặc to-V.'
   },
 
   // ==========================================================
@@ -420,7 +529,8 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   // ==========================================================
   {
     id: 'en_u1_vocab_29', exKey: 'vocabulary', exTitle: 'Từ vựng • Hoạt động lúc rảnh', sourcePages: [18],
-    questionText: 'Complete the sentence (Looking Back Ex 1.2): My favourite leisure activity is ________. I can make many things myself, such as paper flowers and bracelets.',
+    imageSrc: 'assets/sgk_u1/u1_gs_pic5.png',
+    questionText: 'Look at the picture and complete the sentence (Looking Back Ex 1.2): My favourite leisure activity is ________. I can make many things myself, such as paper flowers and bracelets.',
     options: [
       { text: 'doing DIY', isCorrect: true }, { text: 'doing puzzles', isCorrect: false },
       { text: 'playing sport', isCorrect: false }, { text: 'surfing the net', isCorrect: false }
@@ -601,6 +711,19 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   // SKILLS 1: READING (Book p. 14 / PDF p. 16)
   // ==========================================================
   {
+    id: 'en_u1_reading_13', exKey: 'reading', exTitle: 'Đọc hiểu • Trang và gia đình', sourcePages: [16],
+    questionText: 'Look at pictures a, b, and c in Skills 1 (Ex 1). What leisure activities with family can you see?',
+    visualComponent: `<div class="flex flex-col items-center justify-center p-3 bg-slate-50 rounded-2xl border border-slate-200 max-w-md mx-auto">
+      <img src="assets/sgk_u1/u1_s1_abc.png" alt="Skills 1 Ex 1 pictures a, b, c" class="max-h-72 object-contain rounded-xl shadow-sm" onerror="this.onerror=null; this.src='public/assets/sgk_u1/u1_s1_abc.png';" />
+    </div>`,
+    options: [
+      { text: 'a. going for a bike ride / cycling, b. making dresses (doing DIY), c. cooking', isCorrect: true },
+      { text: 'a. playing badminton, b. doing origami, c. surfing the net', isCorrect: false },
+      { text: 'a. snowboarding, b. knitting, c. doing puzzles', isCorrect: false },
+      { text: 'a. riding a horse, b. reading books, c. messaging friends', isCorrect: false }
+    ], explanation: 'Skills 1 Ex 1 trang 14 SGK (PDF tr. 16): a. đạp xe cùng gia đình, b. may váy/làm đồ DIY cùng mẹ, c. nấu ăn cùng anh trai.'
+  },
+  {
     id: 'en_u1_reading_6', exKey: 'reading', exTitle: 'Đọc hiểu • Trang và gia đình', sourcePages: [16],
     questionText: 'Read the passage and choose the correct answer (Ex 2.1): The text is about Trang’s leisure activities ________.',
     readingContext: U1_TRANG_FAMILY_CONTEXT,
@@ -683,6 +806,7 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_writing_2', exKey: 'writing', exTitle: 'Viết • Email về thời gian rảnh', sourcePages: [17],
     questionText: 'Choose the logical order of parts in the model email (Skills 2 Ex 5).',
+    readingContext: U1_EMAIL_TEMPLATE_CONTEXT,
     options: [
       { text: 'Subject → greeting / reply → activities & reasons → closing → signature', isCorrect: true },
       { text: 'Signature → Subject → closing → greeting → main body', isCorrect: false },
@@ -693,6 +817,7 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_writing_3', exKey: 'writing', exTitle: 'Viết • Email về thời gian rảnh', sourcePages: [17],
     questionText: 'Plan an 80–100 word email about your free time with friends. Choose the key points needed to develop your email.',
+    readingContext: U1_EMAIL_TEMPLATE_CONTEXT,
     type: 'keypoint_checklist', totalPoints: 3,
     keypoints: [
       { pointNum: 1, title: 'Opening the email', template: 'Respond to your penfriend and introduce the topic: {open}.', slots: [{ id: 'open', expected: 'It’s nice to hear from you again. Let me tell you about my free time.', options: ['It’s nice to hear from you again. Let me tell you about my free time.', 'I am writing a recipe for dinner.', 'This is my school timetable.'] }] },
@@ -764,23 +889,26 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_writing_10', exKey: 'writing', exTitle: 'Viết • Từ vựng trong ngữ cảnh', sourcePages: [18],
     questionText: 'Complete the passage about Ann (Looking Back Ex 4.1): “Ann is my best friend. She usually has free time at the weekend. She enjoys ________ at the riding club.” (1. ride)',
+    readingContext: U1_LOOKING_BACK_ANN_CONTEXT,
     options: [
       { text: 'riding a horse', isCorrect: true }, { text: 'to ride a horse', isCorrect: false }, { text: 'ride a horse', isCorrect: false }, { text: 'rode a horse', isCorrect: false }
-    ], explanation: '<em>Enjoy</em> chỉ đi với V-ing: <em>riding a horse</em>.'
+    ], explanation: 'Hình 1 minh họa cưỡi ngựa (<em>ride a horse</em>); <em>enjoy</em> chỉ đi với V-ing: <em>riding a horse</em>.'
   },
   {
     id: 'en_u1_writing_12', exKey: 'writing', exTitle: 'Viết • Từ vựng trong ngữ cảnh', sourcePages: [18],
     questionText: 'Complete the passage about Ann (Looking Back Ex 4.2–3): “Sometimes, she likes (2. read) ________ or (3. message) ________.”',
+    readingContext: U1_LOOKING_BACK_ANN_CONTEXT,
     options: [
       { text: 'reading (books) or messaging (friends)', isCorrect: true },
       { text: 'read (books) or message (friends)', isCorrect: false },
       { text: 'to reading (books) or messaging (friends)', isCorrect: false },
       { text: 'reads (books) or messages (friends)', isCorrect: false }
-    ], explanation: 'Sau <em>likes</em> dùng V-ing hoặc to-infinitive (ở đây cần chia song song hai động từ: <em>reading ... or messaging ...</em> hoặc <em>to read ... or to message ...</em>).'
+    ], explanation: 'Hình 2 minh họa đọc sách (<em>reading books</em>) và hình 3 minh họa nhắn tin (<em>messaging friends</em>). Sau <em>likes</em> cần chia song song.'
   },
   {
     id: 'en_u1_writing_11', exKey: 'writing', exTitle: 'Viết • Từ vựng trong ngữ cảnh', sourcePages: [18],
     questionText: 'Complete the passage about Ann (Looking Back Ex 4.4–5): “She also loves (4. make) ________ and (5. knit) ________.”',
+    readingContext: U1_LOOKING_BACK_ANN_CONTEXT,
     options: [
       { text: 'making paper flowers and knitting', isCorrect: true }, { text: 'make paper flowers and to knit', isCorrect: false },
       { text: 'to making paper flowers and knit', isCorrect: false }, { text: 'made paper flowers and knitting', isCorrect: false }
@@ -789,6 +917,7 @@ window.ENGLISH_UNIT1_SGK_DATABASE = [
   {
     id: 'en_u1_writing_13', exKey: 'writing', exTitle: 'Viết • Từ vựng trong ngữ cảnh', sourcePages: [18],
     questionText: 'Complete the passage about Ann (Looking Back Ex 4.6): “However, there is one thing she doesn’t like doing in her free time. She dislikes (6. play) ________.”',
+    readingContext: U1_LOOKING_BACK_ANN_CONTEXT,
     options: [
       { text: 'playing badminton', isCorrect: true }, { text: 'to play badminton', isCorrect: false },
       { text: 'play badminton', isCorrect: false }, { text: 'played badminton', isCorrect: false }

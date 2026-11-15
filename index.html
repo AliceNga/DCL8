@@ -56,7 +56,18 @@
 
   <!-- DỮ LIỆU ĐỀ CƯƠNG 9 MÔN HỌC (DATA MODULES - v2.2.0) -->
   <script src="data/tienganh.js?v=2.2.0"></script>
-  <script src="data/tienganh_unit1_sgk.js?v=1.0.2"></script>
+  <script src="data/tienganh_unit1_sgk.js?v=1.0.3"></script>
+  <script src="data/tienganh_unit2_sgk.js?v=1.0.0"></script>
+  <script src="data/tienganh_unit3_sgk.js?v=1.0.0"></script>
+  <script src="data/tienganh_unit4_sgk.js?v=1.0.1"></script>
+  <script src="data/tienganh_unit5_sgk.js?v=1.0.0"></script>
+  <script src="data/tienganh_unit6_sgk.js?v=1.0.0"></script>
+  <script src="data/tienganh_unit7_sgk.js?v=1.0.0"></script>
+  <script src="data/tienganh_unit8_sgk.js?v=1.0.0"></script>
+  <script src="data/tienganh_unit9_sgk.js?v=1.0.0"></script>
+  <script src="data/tienganh_unit10_sgk.js?v=1.0.0"></script>
+  <script src="data/tienganh_hk1_sgk.js?v=1.0.0"></script>
+  <script src="data/tienganh_hk2_sgk.js?v=1.0.0"></script>
   <script src="data/tienganh_dethi.js?v=2.2.0"></script>
   <script src="data/tienganh_listening.js?v=2.2.0"></script>
   <script src="data/tienganh_unit4_test1.js?v=10T11"></script>
@@ -354,7 +365,18 @@
         <div class="rounded-2xl border border-indigo-200 bg-white p-5 shadow-xs">
           <span class="text-xs font-bold text-indigo-600">HỌC TRÊN LỚP</span><h4 id="dashboard-class-title" class="mt-2 font-extrabold text-slate-900">Sách giáo khoa &amp; bài tập</h4>
           <p id="dashboard-class-description" class="mt-2 text-xs leading-relaxed text-slate-500">Nội dung sách học cả năm, không chia theo học kì.</p>
-          <button id="dashboard-class-button" class="mt-4 w-full rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white py-2.5 text-xs font-bold">Vào bộ bài tập trên lớp</button>
+          <button id="dashboard-class-button" class="mt-4 w-full rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white py-2.5 text-xs font-bold cursor-pointer transition">Vào bộ bài tập trên lớp</button>
+          <button id="dashboard-class-button-u2" class="hidden mt-2 w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 py-2.5 text-xs font-bold cursor-pointer transition">Vào bài tập Unit 2: Life in the Countryside</button>
+          <button id="dashboard-class-button-u3" class="hidden mt-2 w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 py-2.5 text-xs font-bold cursor-pointer transition">Vào bài tập Unit 3: Teenagers</button>
+          <button id="dashboard-class-button-u4" class="hidden mt-2 w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 py-2.5 text-xs font-bold cursor-pointer transition">Vào bài tập Unit 4: Ethnic Groups</button>
+          <button id="dashboard-class-button-u5" class="hidden mt-2 w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 py-2.5 text-xs font-bold cursor-pointer transition">Vào bài tập Unit 5: Customs &amp; Traditions</button>
+          <button id="dashboard-class-button-u6" class="hidden mt-2 w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 py-2.5 text-xs font-bold cursor-pointer transition">Vào bài tập Unit 6: Lifestyles</button>
+          <button id="dashboard-class-button-hk1" class="hidden mt-3 mb-1 w-full rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white py-2.5 px-3 text-xs font-extrabold cursor-pointer transition shadow-xs">Ôn tập Học kì 1: Từ vựng &amp; Ngữ pháp (Units 1–6)</button>
+          <button id="dashboard-class-button-u7" class="hidden mt-2 w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 py-2.5 text-xs font-bold cursor-pointer transition">Vào bài tập Unit 7: Environmental Protection</button>
+          <button id="dashboard-class-button-u8" class="hidden mt-2 w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 py-2.5 text-xs font-bold cursor-pointer transition">Vào bài tập Unit 8: Shopping</button>
+          <button id="dashboard-class-button-u9" class="hidden mt-2 w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 py-2.5 text-xs font-bold cursor-pointer transition">Vào bài tập Unit 9: Natural Disasters</button>
+          <button id="dashboard-class-button-u10" class="hidden mt-2 w-full rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border border-indigo-200 py-2.5 text-xs font-bold cursor-pointer transition">Vào bài tập Unit 10: Communication in the Future</button>
+          <button id="dashboard-class-button-hk2" class="hidden mt-3 w-full rounded-xl bg-teal-600 hover:bg-teal-700 text-white py-2.5 px-3 text-xs font-extrabold cursor-pointer transition shadow-xs">Ôn tập Học kì 2: Từ vựng &amp; Ngữ pháp (Units 6–10)</button>
         </div>
         <div class="rounded-2xl border border-violet-200 bg-white p-5 shadow-xs lg:col-span-2">
           <div class="flex flex-wrap items-center justify-between gap-3"><div><span class="text-xs font-bold text-violet-600">PHIẾU CÔ GIÁO</span><h4 class="mt-1 font-extrabold text-slate-900">Học thêm &amp; luyện đề</h4></div>
@@ -1911,6 +1933,17 @@
     const STORAGE_KEYS = {
       en: 'app_stats_tieng_anh_8',
       en_unit1_sgk: 'app_stats_tieng_anh_unit1_sgk',
+      en_unit2_sgk: 'app_stats_tieng_anh_unit2_sgk',
+      en_unit3_sgk: 'app_stats_tieng_anh_unit3_sgk',
+      en_unit4_sgk: 'app_stats_tieng_anh_unit4_sgk',
+      en_unit5_sgk: 'app_stats_tieng_anh_unit5_sgk',
+      en_unit6_sgk: 'app_stats_tieng_anh_unit6_sgk',
+      en_unit7_sgk: 'app_stats_tieng_anh_unit7_sgk',
+      en_unit8_sgk: 'app_stats_tieng_anh_unit8_sgk',
+      en_unit9_sgk: 'app_stats_tieng_anh_unit9_sgk',
+      en_unit10_sgk: 'app_stats_tieng_anh_unit10_sgk',
+      en_hk1_sgk: 'app_stats_tieng_anh_hk1_sgk',
+      en_hk2_sgk: 'app_stats_tieng_anh_hk2_sgk',
       en_listening: 'app_stats_tieng_anh_listening',
       en_802: 'app_stats_tieng_anh_802',
       en_805: 'app_stats_tieng_anh_805',
@@ -1972,6 +2005,17 @@
        ========================================================================= */
     var ENGLISH_DATABASE = window.ENGLISH_DATABASE || [];
     var ENGLISH_UNIT1_SGK_DATABASE = window.ENGLISH_UNIT1_SGK_DATABASE || [];
+    var ENGLISH_UNIT2_SGK_DATABASE = window.ENGLISH_UNIT2_SGK_DATABASE || [];
+    var ENGLISH_UNIT3_SGK_DATABASE = window.ENGLISH_UNIT3_SGK_DATABASE || [];
+    var ENGLISH_UNIT4_SGK_DATABASE = window.ENGLISH_UNIT4_SGK_DATABASE || [];
+    var ENGLISH_UNIT5_SGK_DATABASE = window.ENGLISH_UNIT5_SGK_DATABASE || [];
+    var ENGLISH_UNIT6_SGK_DATABASE = window.ENGLISH_UNIT6_SGK_DATABASE || [];
+    var ENGLISH_UNIT7_SGK_DATABASE = window.ENGLISH_UNIT7_SGK_DATABASE || [];
+    var ENGLISH_UNIT8_SGK_DATABASE = window.ENGLISH_UNIT8_SGK_DATABASE || [];
+    var ENGLISH_UNIT9_SGK_DATABASE = window.ENGLISH_UNIT9_SGK_DATABASE || [];
+    var ENGLISH_UNIT10_SGK_DATABASE = window.ENGLISH_UNIT10_SGK_DATABASE || [];
+    var ENGLISH_HK1_SGK_DATABASE = window.ENGLISH_HK1_SGK_DATABASE || [];
+    var ENGLISH_HK2_SGK_DATABASE = window.ENGLISH_HK2_SGK_DATABASE || [];
     var LISTENING_PRACTICE_DATABASE = window.LISTENING_PRACTICE_DATABASE || [];
     var EXAM_802_DATABASE = window.EXAM_802_DATABASE || [];
     var EXAM_805_DATABASE = window.EXAM_805_DATABASE || [];
@@ -1993,6 +2037,17 @@
     const SUBJECT_MAP = {
       en: { title: 'Đề Cương Tiếng Anh 8 (Units 1, 2, 3)', badge: 'Tiếng Anh 8', dataset: ENGLISH_DATABASE, color: 'indigo' },
       en_unit1_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 1: Leisure Time', badge: 'Tiếng Anh 8 • Unit 1', dataset: ENGLISH_UNIT1_SGK_DATABASE, color: 'indigo' },
+      en_unit2_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 2: Life in the Countryside', badge: 'Tiếng Anh 8 • Unit 2', dataset: ENGLISH_UNIT2_SGK_DATABASE, color: 'indigo' },
+      en_unit3_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 3: Teenagers', badge: 'Tiếng Anh 8 • Unit 3', dataset: ENGLISH_UNIT3_SGK_DATABASE, color: 'indigo' },
+      en_unit4_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 4: Ethnic Groups of Viet Nam', badge: 'Tiếng Anh 8 • Unit 4', dataset: ENGLISH_UNIT4_SGK_DATABASE, color: 'indigo' },
+      en_unit5_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 5: Our Customs and Traditions', badge: 'Tiếng Anh 8 • Unit 5', dataset: ENGLISH_UNIT5_SGK_DATABASE, color: 'indigo' },
+      en_unit6_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 6: Lifestyles', badge: 'Tiếng Anh 8 • Unit 6', dataset: ENGLISH_UNIT6_SGK_DATABASE, color: 'indigo' },
+      en_unit7_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 7: Environmental Protection', badge: 'Tiếng Anh 8 • Unit 7', dataset: ENGLISH_UNIT7_SGK_DATABASE, color: 'indigo' },
+      en_unit8_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 8: Shopping', badge: 'Tiếng Anh 8 • Unit 8', dataset: ENGLISH_UNIT8_SGK_DATABASE, color: 'indigo' },
+      en_unit9_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 9: Natural Disasters', badge: 'Tiếng Anh 8 • Unit 9', dataset: ENGLISH_UNIT9_SGK_DATABASE, color: 'indigo' },
+      en_unit10_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 10: Communication in the Future', badge: 'Tiếng Anh 8 • Unit 10', dataset: ENGLISH_UNIT10_SGK_DATABASE, color: 'indigo' },
+      en_hk1_sgk: { title: 'Tiếng Anh 8 • Ôn tập Học kì 1 (Từ vựng tr. 138–139, Ngữ pháp Units 1–6 & Review 2)', badge: 'Tiếng Anh 8 • Ôn tập HK1', dataset: ENGLISH_HK1_SGK_DATABASE, color: 'emerald' },
+      en_hk2_sgk: { title: 'Tiếng Anh 8 • Ôn tập Học kì 2 (Từ vựng tr. 139–141 & Ngữ pháp Units 6–10)', badge: 'Tiếng Anh 8 • Ôn tập HK2', dataset: ENGLISH_HK2_SGK_DATABASE, color: 'teal' },
       en_listening: { title: 'Đề Luyện Nghe Tiếng Anh 8 (Practice Listening Units 1-2-3)', badge: 'Luyện Nghe U1-2-3', dataset: LISTENING_PRACTICE_DATABASE, color: 'violet', isListeningTest: true },
       en_802: { title: 'Đề Thi Giữa Kì 1 - Mã Đề 802 (2025-2026)', badge: 'Mã đề 802', dataset: EXAM_802_DATABASE, color: 'indigo' },
       en_805: { title: 'Đề Thi Giữa Kì 1 - Mã Đề 805 (2024-2025)', badge: 'Mã đề 805', dataset: EXAM_805_DATABASE, color: 'emerald' },
@@ -2164,11 +2219,30 @@
       const hasEnglishTextbook = subjectKey === 'en';
       dashboardEl('dashboard-class-title').textContent = hasClassExercises ? 'Sách giáo khoa & bài tập' : 'Tài liệu học trên lớp';
       dashboardEl('dashboard-class-description').textContent = hasEnglishTextbook
-        ? 'Ôn từ vựng, ngữ pháp, phát âm, đọc hiểu và viết theo Unit 1: Leisure Time.'
+        ? 'Ôn từ vựng, ngữ pháp, phát âm, đọc hiểu và viết theo sách giáo khoa Units 1–10 cùng bộ Ôn tập Học kì 1 & Học kì 2 (tr. 138–141).'
         : 'Chưa có nội dung SGK/SBT được tách riêng cho môn này trong khu vực Học & Ôn Thi.';
-      dashboardEl('dashboard-class-button').textContent = 'Vào bài tập Unit 1';
+      dashboardEl('dashboard-class-button').textContent = 'Vào bài tập Unit 1: Leisure Time';
       dashboardEl('dashboard-class-button').classList.toggle('hidden', !hasClassExercises);
       dashboardEl('dashboard-class-button').onclick = hasClassExercises ? () => selectSubject('en_unit1_sgk') : null;
+      [
+        ['dashboard-class-button-u2', 'en_unit2_sgk'],
+        ['dashboard-class-button-u3', 'en_unit3_sgk'],
+        ['dashboard-class-button-u4', 'en_unit4_sgk'],
+        ['dashboard-class-button-u5', 'en_unit5_sgk'],
+        ['dashboard-class-button-u6', 'en_unit6_sgk'],
+        ['dashboard-class-button-hk1', 'en_hk1_sgk'],
+        ['dashboard-class-button-u7', 'en_unit7_sgk'],
+        ['dashboard-class-button-u8', 'en_unit8_sgk'],
+        ['dashboard-class-button-u9', 'en_unit9_sgk'],
+        ['dashboard-class-button-u10', 'en_unit10_sgk'],
+        ['dashboard-class-button-hk2', 'en_hk2_sgk']
+      ].forEach(([btnId, subjKey]) => {
+        const btn = dashboardEl(btnId);
+        if (btn) {
+          btn.classList.toggle('hidden', !hasClassExercises);
+          btn.onclick = hasClassExercises ? () => selectSubject(subjKey) : null;
+        }
+      });
       setDashboardVisible('english-extra-materials', subjectKey === 'en');
       setDashboardVisible('english-exam-materials', subjectKey === 'en');
       setDashboardVisible('dashboard-handout-empty', subjectKey !== 'en');
@@ -2309,6 +2383,17 @@
       const datasets = {
         en: window.ENGLISH_DATABASE,
         en_unit1_sgk: window.ENGLISH_UNIT1_SGK_DATABASE,
+        en_unit2_sgk: window.ENGLISH_UNIT2_SGK_DATABASE,
+        en_unit3_sgk: window.ENGLISH_UNIT3_SGK_DATABASE,
+        en_unit4_sgk: window.ENGLISH_UNIT4_SGK_DATABASE,
+        en_unit5_sgk: window.ENGLISH_UNIT5_SGK_DATABASE,
+        en_unit6_sgk: window.ENGLISH_UNIT6_SGK_DATABASE,
+        en_unit7_sgk: window.ENGLISH_UNIT7_SGK_DATABASE,
+        en_unit8_sgk: window.ENGLISH_UNIT8_SGK_DATABASE,
+        en_unit9_sgk: window.ENGLISH_UNIT9_SGK_DATABASE,
+        en_unit10_sgk: window.ENGLISH_UNIT10_SGK_DATABASE,
+        en_hk1_sgk: window.ENGLISH_HK1_SGK_DATABASE,
+        en_hk2_sgk: window.ENGLISH_HK2_SGK_DATABASE,
         en_listening: window.LISTENING_PRACTICE_DATABASE,
         en_802: window.EXAM_802_DATABASE,
         en_805: window.EXAM_805_DATABASE,
@@ -2718,7 +2803,7 @@
         cardBorder = isCorrect ? 'border-emerald-300 ring-1 ring-emerald-200 bg-white' : 'border-rose-300 ring-1 ring-rose-200 bg-white';
       }
 
-      const isLegacyEnglishPronunciation = ['en', 'en_unit1_sgk'].includes(currentSubject) && (q.isAudioQuiz || q.exKey === 'ex1' || q.exKey === 'ex2' || q.exKey === 'phonetics');
+      const isLegacyEnglishPronunciation = ['en', 'en_unit1_sgk', 'en_unit2_sgk', 'en_unit3_sgk', 'en_unit4_sgk', 'en_unit5_sgk', 'en_unit6_sgk', 'en_unit7_sgk', 'en_unit8_sgk', 'en_unit9_sgk', 'en_unit10_sgk', 'en_hk1_sgk', 'en_hk2_sgk'].includes(currentSubject) && (q.isAudioQuiz || q.exKey === 'ex1' || q.exKey === 'ex2' || q.exKey === 'phonetics');
       const isExtraEnglishPronunciation = ['en_extra_u4_test1', 'en_extra_topic4_bo3'].includes(currentSubject)
         && ['phonetics', 'stress'].includes(q.exKey);
       const showOptionAudio = isLegacyEnglishPronunciation || isExtraEnglishPronunciation;
@@ -2900,9 +2985,18 @@
             ${q.questionText}
           </div>
 
+          <!-- Optional Reading Passage / Context -->
+          ${(q.readingContext || q.readingPassage) ? `
+            <div class="my-3">${q.readingContext || q.readingPassage}</div>
+          ` : ''}
+
           <!-- Optional Visual Component / Diagram / Technical Drawing -->
-          ${q.visualComponent ? `
-            <div class="my-3">${q.visualComponent}</div>
+          ${(q.visualComponent || q.imageSrc) ? `
+            <div class="my-3">${q.visualComponent || `
+              <div class="flex flex-col items-center justify-center p-3 sm:p-4 bg-slate-50 rounded-2xl border border-slate-200 shadow-xs max-w-sm mx-auto">
+                <img src="${q.imageSrc}" alt="Illustration" class="max-h-56 object-contain rounded-xl shadow-sm border border-slate-100" onerror="this.onerror=null; this.src='public/${q.imageSrc}';" />
+              </div>
+            `}</div>
           ` : ''}
 
           <!-- KEYPOINT CHECKLIST SLOTS -->
