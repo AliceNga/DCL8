@@ -56,6 +56,7 @@
 
   <!-- DỮ LIỆU ĐỀ CƯƠNG 9 MÔN HỌC (DATA MODULES - v2.2.0) -->
   <script src="data/tienganh.js?v=2.2.0"></script>
+  <script src="data/tienganh_ck1.js?v=1.0.1"></script>
   <script src="data/tienganh_unit1_sgk.js?v=1.0.3"></script>
   <script src="data/tienganh_unit2_sgk.js?v=1.0.0"></script>
   <script src="data/tienganh_unit3_sgk.js?v=1.0.0"></script>
@@ -187,7 +188,11 @@
             </div>
             <button onclick="selectSubject('en'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-indigo-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
               <span class="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center flex-shrink-0">🇬🇧</span>
-              <div><div>Tiếng Anh 8 (Có loa phát âm)</div><div class="text-[10px] text-slate-400 font-normal">Units 1, 2, 3 (83 câu)</div></div>
+              <div><div>Tiếng Anh 8 (Giữa kì 1)</div><div class="text-[10px] text-slate-400 font-normal">Units 1, 2, 3 (83 câu)</div></div>
+            </button>
+            <button onclick="selectSubject('en_final_k1'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-indigo-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-7 h-7 rounded-lg bg-indigo-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black">CK1</span>
+              <div><div>Tiếng Anh 8 (Cuối kì 1)</div><div class="text-[10px] text-slate-400 font-normal">Units 1–5 (135 câu • Ex 1–10)</div></div>
             </button>
             <button onclick="selectSubject('sci'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-emerald-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
               <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0">🔬</span>
@@ -346,6 +351,53 @@
     <section id="dashboard-empty-outline" class="hidden rounded-2xl border border-slate-200 bg-white p-6 text-center">
       <i data-lucide="folder-open" class="w-8 h-8 mx-auto text-slate-400"></i><h3 class="mt-3 font-bold text-slate-800">Chưa có đề cương cho kì thi này</h3><p class="mt-1 text-sm text-slate-500">Khi có tài liệu, môn ôn tập sẽ được bổ sung tại đây.</p>
       <button onclick="showDashboardPeriods()" class="mt-4 text-sm font-bold text-indigo-600 hover:text-indigo-700">Chọn kì thi khác</button>
+    </section>
+
+    <section id="final-k1-subjects-section" class="hidden space-y-4 scroll-mt-20">
+      <div class="flex items-center justify-between gap-3">
+        <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+          <i data-lucide="layout-grid" class="w-5 h-5 text-indigo-600"></i> <span id="final-k1-subjects-title">Danh Sách Môn Ôn Tập Cuối Kì 1</span>
+        </h3>
+        <button onclick="showDashboardPeriods()" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs font-bold text-slate-600 hover:bg-slate-50 cursor-pointer">Quay lại kì thi</button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl border border-slate-200/90 hover:border-indigo-400 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 border border-indigo-100 flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                🇬🇧
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                <i data-lucide="volume-2" class="w-3 h-3 text-indigo-600"></i> Có loa + 6 ảnh gốc
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-indigo-600">THCS Nghĩa Tân • 2026 - 2027</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Cương Cuối Kì 1: Tiếng Anh 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                Đầy đủ Units 1–5 theo đề cương PDF (135 câu • Ex 1–10): Phát âm, Trọng âm, Ngữ pháp &amp; Từ vựng, Giao tiếp, Đọc điền, Đọc hiểu, Biển báo, Sắp xếp &amp; Viết câu.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-en_final_k1-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-indigo-500">Điểm cao</div><div id="dash-en_final_k1-highest" class="text-sm font-extrabold text-indigo-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-en_final_k1-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('en_final_k1')" class="flex-1 py-2.5 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Làm Bài
+            </button>
+            <button onclick="openHistoryModal('app_stats_tieng_anh_ck1', 'Đề Cương Cuối Kì 1 - Tiếng Anh 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section id="learning-subjects-section" class="hidden space-y-4">
@@ -1932,6 +1984,7 @@
        ========================================================================= */
     const STORAGE_KEYS = {
       en: 'app_stats_tieng_anh_8',
+      en_final_k1: 'app_stats_tieng_anh_ck1',
       en_unit1_sgk: 'app_stats_tieng_anh_unit1_sgk',
       en_unit2_sgk: 'app_stats_tieng_anh_unit2_sgk',
       en_unit3_sgk: 'app_stats_tieng_anh_unit3_sgk',
@@ -2004,6 +2057,7 @@
        SUBJECT DATABASES (LOADED FROM /data/ EXTERNAL SCRIPTS)
        ========================================================================= */
     var ENGLISH_DATABASE = window.ENGLISH_DATABASE || [];
+    var ENGLISH_CK1_DATABASE = window.ENGLISH_CK1_DATABASE || [];
     var ENGLISH_UNIT1_SGK_DATABASE = window.ENGLISH_UNIT1_SGK_DATABASE || [];
     var ENGLISH_UNIT2_SGK_DATABASE = window.ENGLISH_UNIT2_SGK_DATABASE || [];
     var ENGLISH_UNIT3_SGK_DATABASE = window.ENGLISH_UNIT3_SGK_DATABASE || [];
@@ -2036,6 +2090,7 @@
        ========================================================================= */
     const SUBJECT_MAP = {
       en: { title: 'Đề Cương Tiếng Anh 8 (Units 1, 2, 3)', badge: 'Tiếng Anh 8', dataset: ENGLISH_DATABASE, color: 'indigo' },
+      en_final_k1: { title: 'Đề Cương Cuối Kì 1 Tiếng Anh 8 (Units 1–5 • THCS Nghĩa Tân)', badge: 'Tiếng Anh 8 • Cuối kì 1', dataset: ENGLISH_CK1_DATABASE, color: 'indigo' },
       en_unit1_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 1: Leisure Time', badge: 'Tiếng Anh 8 • Unit 1', dataset: ENGLISH_UNIT1_SGK_DATABASE, color: 'indigo' },
       en_unit2_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 2: Life in the Countryside', badge: 'Tiếng Anh 8 • Unit 2', dataset: ENGLISH_UNIT2_SGK_DATABASE, color: 'indigo' },
       en_unit3_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 3: Teenagers', badge: 'Tiếng Anh 8 • Unit 3', dataset: ENGLISH_UNIT3_SGK_DATABASE, color: 'indigo' },
@@ -2124,7 +2179,7 @@
 
     function arrangeDashboardSections() {
       const root = dashboardEl('view-dashboard');
-      const ids = ['dashboard-periods', 'dashboard-empty-outline', 'subjects-list-section', 'learning-subjects-section', 'dashboard-subject-detail', 'english-extra-materials', 'english-exam-materials'];
+      const ids = ['dashboard-periods', 'dashboard-empty-outline', 'final-k1-subjects-section', 'subjects-list-section', 'learning-subjects-section', 'dashboard-subject-detail', 'english-extra-materials', 'english-exam-materials'];
       ids.forEach(id => { const el = dashboardEl(id); if (el) root.appendChild(el); });
     }
 
@@ -2132,7 +2187,7 @@
       dashboardFlow = 'home';
       setDashboardVisible('dashboard-hero', true);
       setDashboardVisible('dashboard-home-links', true);
-      ['dashboard-periods', 'dashboard-empty-outline', 'subjects-list-section', 'learning-subjects-section', 'dashboard-subject-detail', 'english-extra-materials', 'english-exam-materials'].forEach(id => setDashboardVisible(id, false));
+      ['dashboard-periods', 'dashboard-empty-outline', 'final-k1-subjects-section', 'subjects-list-section', 'learning-subjects-section', 'dashboard-subject-detail', 'english-extra-materials', 'english-exam-materials'].forEach(id => setDashboardVisible(id, false));
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -2142,6 +2197,7 @@
       setDashboardVisible('dashboard-home-links', false);
       setDashboardVisible('dashboard-periods', true);
       setDashboardVisible('dashboard-empty-outline', false);
+      setDashboardVisible('final-k1-subjects-section', false);
       setDashboardVisible('subjects-list-section', false);
       setDashboardVisible('learning-subjects-section', false);
       setDashboardVisible('dashboard-subject-detail', false);
@@ -2158,6 +2214,7 @@
       setDashboardVisible('dashboard-home-links', false);
       setDashboardVisible('dashboard-periods', false);
       setDashboardVisible('dashboard-empty-outline', false);
+      setDashboardVisible('final-k1-subjects-section', false);
       setDashboardVisible('subjects-list-section', false);
       setDashboardVisible('learning-subjects-section', true);
       setDashboardVisible('dashboard-subject-detail', false);
@@ -2173,6 +2230,7 @@
 
     function showDashboardPeriods() {
       setDashboardVisible('dashboard-empty-outline', false);
+      setDashboardVisible('final-k1-subjects-section', false);
       setDashboardVisible('subjects-list-section', false);
       setDashboardVisible('dashboard-periods', true);
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -2184,10 +2242,17 @@
       setDashboardVisible('dashboard-periods', false);
       if (period === 'mid_k1') {
         setDashboardVisible('dashboard-empty-outline', false);
+        setDashboardVisible('final-k1-subjects-section', false);
         setDashboardVisible('subjects-list-section', true);
         dashboardEl('subjects-list-title').textContent = `Danh Sách Môn Ôn Tập ${titles[period]}`;
+      } else if (period === 'final_k1') {
+        setDashboardVisible('dashboard-empty-outline', false);
+        setDashboardVisible('subjects-list-section', false);
+        setDashboardVisible('final-k1-subjects-section', true);
+        dashboardEl('final-k1-subjects-title').textContent = `Danh Sách Môn Ôn Tập ${titles[period]}`;
       } else {
         setDashboardVisible('subjects-list-section', false);
+        setDashboardVisible('final-k1-subjects-section', false);
         setDashboardVisible('dashboard-empty-outline', true);
         dashboardEl('dashboard-empty-outline').querySelector('h3').textContent = `Chưa có đề cương ${titles[period]}`;
       }
@@ -2382,6 +2447,7 @@
 
       const datasets = {
         en: window.ENGLISH_DATABASE,
+        en_final_k1: window.ENGLISH_CK1_DATABASE,
         en_unit1_sgk: window.ENGLISH_UNIT1_SGK_DATABASE,
         en_unit2_sgk: window.ENGLISH_UNIT2_SGK_DATABASE,
         en_unit3_sgk: window.ENGLISH_UNIT3_SGK_DATABASE,
@@ -2803,7 +2869,7 @@
         cardBorder = isCorrect ? 'border-emerald-300 ring-1 ring-emerald-200 bg-white' : 'border-rose-300 ring-1 ring-rose-200 bg-white';
       }
 
-      const isLegacyEnglishPronunciation = ['en', 'en_unit1_sgk', 'en_unit2_sgk', 'en_unit3_sgk', 'en_unit4_sgk', 'en_unit5_sgk', 'en_unit6_sgk', 'en_unit7_sgk', 'en_unit8_sgk', 'en_unit9_sgk', 'en_unit10_sgk', 'en_hk1_sgk', 'en_hk2_sgk'].includes(currentSubject) && (q.isAudioQuiz || q.exKey === 'ex1' || q.exKey === 'ex2' || q.exKey === 'phonetics');
+      const isLegacyEnglishPronunciation = ['en', 'en_final_k1', 'en_unit1_sgk', 'en_unit2_sgk', 'en_unit3_sgk', 'en_unit4_sgk', 'en_unit5_sgk', 'en_unit6_sgk', 'en_unit7_sgk', 'en_unit8_sgk', 'en_unit9_sgk', 'en_unit10_sgk', 'en_hk1_sgk', 'en_hk2_sgk'].includes(currentSubject) && (q.isAudioQuiz || q.exKey === 'ex1' || q.exKey === 'ex2' || q.exKey === 'phonetics');
       const isExtraEnglishPronunciation = ['en_extra_u4_test1', 'en_extra_topic4_bo3'].includes(currentSubject)
         && ['phonetics', 'stress'].includes(q.exKey);
       const showOptionAudio = isLegacyEnglishPronunciation || isExtraEnglishPronunciation;
