@@ -75,12 +75,22 @@
   <script src="data/tienganh_nouns_bo2.js?v=10T11"></script>
   <script src="data/tienganh_unit4_bo3.js?v=10T11"></script>
   <script src="data/khoahoc.js?v=2.2.0"></script>
+  <script src="data/khoahoc_ck1.js?v=1.0.0"></script>
+  <script src="data/khoahoc_ck1_exam.js?v=1.0.0"></script>
   <script src="data/tinhoc.js?v=2.2.0"></script>
   <script src="data/toan.js?v=2.2.0"></script>
   <script src="data/lichsu.js?v=2.2.0"></script>
+  <script src="data/lichsu_ck1.js?v=1.0.0"></script>
+  <script src="data/lichsu_ck1_exam.js?v=1.0.0"></script>
   <script src="data/dialy.js?v=2.2.0"></script>
+  <script src="data/dialy_ck1.js?v=1.0.0"></script>
+  <script src="data/dialy_ck1_exam.js?v=1.0.0"></script>
   <script src="data/gdcd.js?v=2.2.0"></script>
+  <script src="data/gdcd_ck1.js?v=1.0.0"></script>
+  <script src="data/gdcd_ck1_exam.js?v=1.0.0"></script>
   <script src="data/congnghe.js?v=2.2.0"></script>
+  <script src="data/congnghe_ck1.js?v=1.0.0"></script>
+  <script src="data/congnghe_ck1_exam.js?v=1.0.0"></script>
   <script src="data/nguvan.js?v=2.2.0"></script>
   <script src="data/doichieu.js?v=2.2.0"></script>
 
@@ -183,6 +193,26 @@
               <span class="w-8 h-8 rounded-lg bg-violet-600 text-white flex items-center justify-center flex-shrink-0 text-xs font-black shadow-xs">🎧</span>
               <div><div class="text-violet-950 font-black">Luyện Nghe Units 1-2-3 (Chuẩn PDF)</div><div class="text-[10px] text-slate-500 font-normal">48 câu trắc nghiệm • Kèm 6 Audio & Làm từng câu</div></div>
             </button>
+            <button onclick="selectSubject('geo_final_k1_exam'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-emerald-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black shadow-xs">ĐỊA</span>
+              <div><div class="text-emerald-950 font-black">Thi Thử Cuối Kì 1: Địa Lí 8</div><div class="text-[10px] text-slate-500 font-normal">26 câu mới cùng chủ đề • Kèm bảng số liệu nhiệt độ</div></div>
+            </button>
+            <button onclick="selectSubject('khtn_final_k1_exam'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-teal-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-8 h-8 rounded-lg bg-teal-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black shadow-xs">KHTN</span>
+              <div><div class="text-teal-950 font-black">Thi Thử Cuối Kì 1: KHTN 8</div><div class="text-[10px] text-slate-500 font-normal">27 câu mới (24 TN + 3 Tự luận Lý-Hóa-Sinh)</div></div>
+            </button>
+            <button onclick="selectSubject('his_final_k1_exam'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-orange-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-8 h-8 rounded-lg bg-orange-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black shadow-xs">SỬ</span>
+              <div><div class="text-orange-950 font-black">Thi Thử Cuối Kì 1: Lịch Sử 8</div><div class="text-[10px] text-slate-500 font-normal">27 câu mới (24 TN + 3 Tự luận Bài 1–11)</div></div>
+            </button>
+            <button onclick="selectSubject('gdcd_final_k1_exam'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-pink-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-8 h-8 rounded-lg bg-pink-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black shadow-xs">GDCD</span>
+              <div><div class="text-pink-950 font-black">Thi Thử Cuối Kì 1: GDCD 8</div><div class="text-[10px] text-slate-500 font-normal">17 câu mới (12 TN + 2 Đ/S + 3 Tự luận Bài 1–5)</div></div>
+            </button>
+            <button onclick="selectSubject('tech_final_k1_exam'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-sky-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-8 h-8 rounded-lg bg-sky-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black shadow-xs">CN</span>
+              <div><div class="text-sky-950 font-black">Thi Thử Cuối Kì 1: Công Nghệ 8</div><div class="text-[10px] text-slate-500 font-normal">20 câu mới (16 TN + 1 Đ/S + 3 Tự luận đọc bản vẽ)</div></div>
+            </button>
             <div class="px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-slate-400 mt-1">
               Đề Cương 9 Môn Học (THCS Nghĩa Tân)
             </div>
@@ -196,23 +226,43 @@
             </button>
             <button onclick="selectSubject('sci'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-emerald-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
               <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0">🔬</span>
-              <div><div>Khoa Học Tự Nhiên 8</div><div class="text-[10px] text-slate-400 font-normal">Lý - Hóa - Sinh & Sơ đồ ý</div></div>
+              <div><div>Khoa Học Tự Nhiên 8 (Giữa kì 1)</div><div class="text-[10px] text-slate-400 font-normal">Lý - Hóa - Sinh &amp; Sơ đồ ý</div></div>
+            </button>
+            <button onclick="selectSubject('khtn_final_k1'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-emerald-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black">CK1</span>
+              <div><div>Khoa Học Tự Nhiên 8 (Cuối kì 1 • PDF)</div><div class="text-[10px] text-slate-400 font-normal">47 câu (30 TN + 17 Tự luận Lý-Hóa-Sinh)</div></div>
             </button>
             <button onclick="selectSubject('tech'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-cyan-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
               <span class="w-7 h-7 rounded-lg bg-cyan-100 text-cyan-700 flex items-center justify-center flex-shrink-0">⚙️</span>
-              <div><div>Công Nghệ 8 (Bản vẽ SVG)</div><div class="text-[10px] text-slate-400 font-normal">Bản vẽ kĩ thuật & Hình chiếu</div></div>
+              <div><div>Công Nghệ 8 (Giữa kì 1)</div><div class="text-[10px] text-slate-400 font-normal">Bản vẽ kĩ thuật & Hình chiếu</div></div>
+            </button>
+            <button onclick="selectSubject('tech_final_k1'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-cyan-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-7 h-7 rounded-lg bg-cyan-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black">CK1</span>
+              <div><div>Công Nghệ 8 (Cuối kì 1 • PDF)</div><div class="text-[10px] text-slate-400 font-normal">10 TN + 1 Đ/S + 5 Tự luận &amp; Bản vẽ SVG</div></div>
             </button>
             <button onclick="selectSubject('his'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-amber-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
               <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center flex-shrink-0">📜</span>
-              <div><div>Lịch Sử 8 (Đủ 4 câu 9 ý)</div><div class="text-[10px] text-slate-400 font-normal">3 cuộc CMTS, CMCN, ĐNA, Trịnh - Nguyễn</div></div>
+              <div><div>Lịch Sử 8 (Giữa kì 1)</div><div class="text-[10px] text-slate-400 font-normal">3 cuộc CMTS, CMCN, ĐNA, Trịnh - Nguyễn</div></div>
+            </button>
+            <button onclick="selectSubject('his_final_k1'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-amber-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-7 h-7 rounded-lg bg-amber-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black">CK1</span>
+              <div><div>Lịch Sử 8 (Cuối kì 1 • Ôn tập PDF)</div><div class="text-[10px] text-slate-400 font-normal">4 Tự luận (Trục SVG) + 21 TN Bài 1–11</div></div>
             </button>
             <button onclick="selectSubject('geo'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-blue-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
               <span class="w-7 h-7 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center flex-shrink-0">🌏</span>
-              <div><div>Địa Lí 8</div><div class="text-[10px] text-slate-400 font-normal">Vị trí, Địa hình, Khoáng sản</div></div>
+              <div><div>Địa Lí 8 (Giữa kì 1)</div><div class="text-[10px] text-slate-400 font-normal">Vị trí, Địa hình, Khoáng sản</div></div>
+            </button>
+            <button onclick="selectSubject('geo_final_k1'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-blue-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black">CK1</span>
+              <div><div>Địa Lí 8 (Cuối kì 1 • Ôn tập PDF)</div><div class="text-[10px] text-slate-400 font-normal">24 TN + 3 Tự luận (Đủ ý 3a, 3b, 3c)</div></div>
             </button>
             <button onclick="selectSubject('gdcd'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-rose-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
               <span class="w-7 h-7 rounded-lg bg-rose-100 text-rose-700 flex items-center justify-center flex-shrink-0">⚖️</span>
-              <div><div>Giáo Dục Công Dân 8</div><div class="text-[10px] text-slate-400 font-normal">Truyền thống, Đa dạng, Cần cù</div></div>
+              <div><div>Giáo Dục Công Dân 8 (Giữa kì 1)</div><div class="text-[10px] text-slate-400 font-normal">Truyền thống, Đa dạng, Cần cù</div></div>
+            </button>
+            <button onclick="selectSubject('gdcd_final_k1'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-rose-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-7 h-7 rounded-lg bg-rose-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black">CK1</span>
+              <div><div>Giáo Dục Công Dân 8 (Cuối kì 1 • PDF)</div><div class="text-[10px] text-slate-400 font-normal">6 TN + 1 Đúng/Sai + 5 Tự luận Bài 1–5</div></div>
             </button>
             <button onclick="selectSubject('tin'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-purple-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
               <span class="w-7 h-7 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center flex-shrink-0">💻</span>
@@ -397,6 +447,376 @@
             </button>
           </div>
         </div>
+
+        <!-- CARD: ĐỀ CƯƠNG CUỐI KÌ 1 ĐỊA LÍ 8 (PHẦN ÔN TẬP) -->
+        <div class="bg-white rounded-3xl border border-slate-200/90 hover:border-blue-400 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 border border-blue-100 flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                🌏
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-50 text-blue-700 border border-blue-200">
+                Phần Ôn Tập • Chuẩn PDF
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-blue-600">THCS Nghĩa Tân • 2026 - 2027</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Cương Cuối Kì 1: Địa Lí 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                Khớp 100% file đề cương (Bài 1–8): <strong>24 câu trắc nghiệm + 3 câu tự luận</strong> (đủ ý 3a, 3b, 3c) về Địa hình, Khoáng sản, Khí hậu, Thủy văn &amp; Biến đổi khí hậu.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-geo_final_k1-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-blue-600">Điểm cao</div><div id="dash-geo_final_k1-highest" class="text-sm font-extrabold text-blue-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-geo_final_k1-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('geo_final_k1')" class="flex-1 py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Ôn Tập Đề Cương
+            </button>
+            <button onclick="openHistoryModal('app_stats_dia_li_ck1', 'Đề Cương Cuối Kì 1 - Địa Lí 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ THI THỬ CUỐI KÌ 1 ĐỊA LÍ 8 (PHẦN THI THỬ - CÂU HỎI MỚI) -->
+        <div class="bg-white rounded-3xl border-2 border-emerald-200 hover:border-emerald-500 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                📝
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                Phần Thi Thử • Đề Mới
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">Cùng Chủ Đề • Câu Hỏi Mới</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Thi Thử Cuối Kì 1: Địa Lí 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                <strong>24 câu trắc nghiệm + 2 câu tự luận</strong> mới hoàn toàn, bao phủ đủ Kiến thức trọng tâm (kèm bảng số liệu nhiệt độ Hà Nội – TP.HCM &amp; biên độ nhiệt năm).
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-geo_final_k1_exam-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-emerald-600">Điểm cao</div><div id="dash-geo_final_k1_exam-highest" class="text-sm font-extrabold text-emerald-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-geo_final_k1_exam-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('geo_final_k1_exam')" class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Thi Thử Đề Mới
+            </button>
+            <button onclick="openHistoryModal('app_stats_dia_li_ck1_exam', 'Đề Thi Thử Cuối Kì 1 - Địa Lí 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ CƯƠNG CUỐI KÌ 1 KHOA HỌC TỰ NHIÊN 8 (PHẦN ÔN TẬP) -->
+        <div class="bg-white rounded-3xl border border-slate-200/90 hover:border-emerald-400 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 border border-emerald-100 flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                🔬
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                Phần Ôn Tập • Chuẩn PDF
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">THCS Nghĩa Tân • 2026 - 2027</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Cương Cuối Kì 1: Khoa Học Tự Nhiên 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                Khớp 100% file đề cương (47 câu = <strong>30 trắc nghiệm + 17 tự luận</strong>): Phần A Lý (Bài 13–19), Phần B Hóa (Bài 2–5, hình thu O₂) &amp; Phần C Sinh (Bài 31, 33, 34, sơ đồ nhóm máu).
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-khtn_final_k1-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-emerald-600">Điểm cao</div><div id="dash-khtn_final_k1-highest" class="text-sm font-extrabold text-emerald-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-khtn_final_k1-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('khtn_final_k1')" class="flex-1 py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Ôn Tập Đề Cương
+            </button>
+            <button onclick="openHistoryModal('app_stats_khtn_ck1', 'Đề Cương Cuối Kì 1 - Khoa Học Tự Nhiên 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ THI THỬ CUỐI KÌ 1 KHOA HỌC TỰ NHIÊN 8 (PHẦN THI THỬ - CÂU HỎI MỚI) -->
+        <div class="bg-white rounded-3xl border-2 border-teal-200 hover:border-teal-500 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-teal-600 text-white flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                🧪
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-teal-50 text-teal-700 border border-teal-200">
+                Phần Thi Thử • Đề Mới
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-teal-600">Cùng Chủ Đề • Câu Hỏi Mới</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Thi Thử Cuối Kì 1: Khoa Học Tự Nhiên 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                <strong>24 câu trắc nghiệm + 3 bài tự luận</strong> (8 Lý + 8 Hóa + 8 Sinh + 3 Tự luận) mới hoàn toàn, chuẩn SGK Kết nối tri thức (đkc 24,79 L/mol).
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-khtn_final_k1_exam-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-teal-600">Điểm cao</div><div id="dash-khtn_final_k1_exam-highest" class="text-sm font-extrabold text-teal-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-khtn_final_k1_exam-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('khtn_final_k1_exam')" class="flex-1 py-2.5 px-3 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Thi Thử Đề Mới
+            </button>
+            <button onclick="openHistoryModal('app_stats_khtn_ck1_exam', 'Đề Thi Thử Cuối Kì 1 - Khoa Học Tự Nhiên 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ CƯƠNG CUỐI KÌ 1 LỊCH SỬ 8 (PHẦN ÔN TẬP) -->
+        <div class="bg-white rounded-3xl border border-slate-200/90 hover:border-amber-400 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 border border-amber-100 flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                📜
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                Phần Ôn Tập • Chuẩn PDF
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-amber-600">THCS Nghĩa Tân • 2026 - 2027</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Cương Cuối Kì 1: Lịch Sử 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                Khớp 100% file đề cương (Bài 1–11): <strong>4 câu tự luận (1a, 1b, 2, 3 kèm trục SVG Mác – Ăng-ghen) + 21 câu trắc nghiệm</strong> điền khuyết chuẩn SGK Kết nối tri thức.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-his_final_k1-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-amber-600">Điểm cao</div><div id="dash-his_final_k1-highest" class="text-sm font-extrabold text-amber-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-his_final_k1-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('his_final_k1')" class="flex-1 py-2.5 px-3 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Ôn Tập Đề Cương
+            </button>
+            <button onclick="openHistoryModal('app_stats_lich_su_ck1', 'Đề Cương Cuối Kì 1 - Lịch Sử 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ THI THỬ CUỐI KÌ 1 LỊCH SỬ 8 (PHẦN THI THỬ - CÂU HỎI MỚI) -->
+        <div class="bg-white rounded-3xl border-2 border-orange-200 hover:border-orange-500 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-orange-600 text-white flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                🏛️
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-orange-50 text-orange-700 border border-orange-200">
+                Phần Thi Thử • Đề Mới
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-orange-600">Cùng Chủ Đề • Đúng Tỉ Trọng 10% – 90%</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Thi Thử Cuối Kì 1: Lịch Sử 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                <strong>24 câu trắc nghiệm + 3 câu tự luận</strong> mới hoàn toàn (4 câu Bài 1–4 + 20 câu Bài 5–11), kiểm tra đúng ma trận kiến thức Cuối kì 1.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-his_final_k1_exam-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-600">Điểm cao</div><div id="dash-his_final_k1_exam-highest" class="text-sm font-extrabold text-orange-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-his_final_k1_exam-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('his_final_k1_exam')" class="flex-1 py-2.5 px-3 rounded-xl bg-orange-600 hover:bg-orange-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Thi Thử Đề Mới
+            </button>
+            <button onclick="openHistoryModal('app_stats_lich_su_ck1_exam', 'Đề Thi Thử Cuối Kì 1 - Lịch Sử 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ CƯƠNG CUỐI KÌ 1 GDCD 8 (PHẦN ÔN TẬP) -->
+        <div class="bg-white rounded-3xl border border-slate-200/90 hover:border-rose-400 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-600 border border-rose-100 flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                ⚖️
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 text-rose-700 border border-rose-200">
+                Phần Ôn Tập • Chuẩn PDF
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-rose-600">THCS Nghĩa Tân • 2026 - 2027</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Cương Cuối Kì 1: GDCD 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                Khớp 100% file đề cương (Bài 1–5): <strong>6 câu TN nhiều lựa chọn + 1 câu Đúng/Sai (4 ý a–d) + 5 câu Tự luận</strong> (đủ ý a, b, c) về Lẽ phải, Cần cù &amp; Bảo vệ môi trường.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-gdcd_final_k1-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-rose-600">Điểm cao</div><div id="dash-gdcd_final_k1-highest" class="text-sm font-extrabold text-rose-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-gdcd_final_k1-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('gdcd_final_k1')" class="flex-1 py-2.5 px-3 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Ôn Tập Đề Cương
+            </button>
+            <button onclick="openHistoryModal('app_stats_gdcd_ck1', 'Đề Cương Cuối Kì 1 - GDCD 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ THI THỬ CUỐI KÌ 1 GDCD 8 (PHẦN THI THỬ - CÂU HỎI MỚI) -->
+        <div class="bg-white rounded-3xl border-2 border-pink-200 hover:border-pink-500 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-pink-600 text-white flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                🛡️
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-pink-50 text-pink-700 border border-pink-200">
+                Phần Thi Thử • Đề Mới
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-pink-600">Cùng Chủ Đề • Câu Hỏi Mới</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Thi Thử Cuối Kì 1: GDCD 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                <strong>12 câu TN + 2 câu Đúng/Sai + 3 bài Tự luận tình huống</strong> mới hoàn toàn, bao phủ đủ 5 bài trọng tâm (Bài 1–5) theo cấu trúc kiểm tra Cuối kì 1.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-gdcd_final_k1_exam-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-pink-600">Điểm cao</div><div id="dash-gdcd_final_k1_exam-highest" class="text-sm font-extrabold text-pink-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-gdcd_final_k1_exam-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('gdcd_final_k1_exam')" class="flex-1 py-2.5 px-3 rounded-xl bg-pink-600 hover:bg-pink-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Thi Thử Đề Mới
+            </button>
+            <button onclick="openHistoryModal('app_stats_gdcd_ck1_exam', 'Đề Thi Thử Cuối Kì 1 - GDCD 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ CƯƠNG CUỐI KÌ 1 CÔNG NGHỆ 8 (PHẦN ÔN TẬP) -->
+        <div class="bg-white rounded-3xl border border-slate-200/90 hover:border-cyan-400 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-cyan-50 text-cyan-600 border border-cyan-100 flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                ⚙️
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-cyan-50 text-cyan-700 border border-cyan-200">
+                Phần Ôn Tập • Chuẩn PDF
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-cyan-600">THCS Nghĩa Tân • 2026 - 2027</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Cương Cuối Kì 1: Công Nghệ 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                Khớp 100% file đề cương (6 chủ đề): <strong>10 TN + 1 Đúng/Sai + 3 Tự luận Lý thuyết (kèm sơ đồ SVG) + 2 Bài tập đọc Bản vẽ nhà &amp; Bản vẽ lắp</strong>.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-tech_final_k1-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-cyan-600">Điểm cao</div><div id="dash-tech_final_k1-highest" class="text-sm font-extrabold text-cyan-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-tech_final_k1-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('tech_final_k1')" class="flex-1 py-2.5 px-3 rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Ôn Tập Đề Cương
+            </button>
+            <button onclick="openHistoryModal('app_stats_cong_nghe_ck1', 'Đề Cương Cuối Kì 1 - Công Nghệ 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ THI THỬ CUỐI KÌ 1 CÔNG NGHỆ 8 (PHẦN THI THỬ - CÂU HỎI MỚI) -->
+        <div class="bg-white rounded-3xl border-2 border-sky-200 hover:border-sky-500 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-sky-600 text-white flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                📐
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-sky-50 text-sky-700 border border-sky-200">
+                Phần Thi Thử • Đề Mới
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-sky-600">Cùng Chủ Đề • Đúng Ma Trận PDF</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Thi Thử Cuối Kì 1: Công Nghệ 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                <strong>16 câu TN + 1 Đúng/Sai + 3 câu Tự luận</strong> mới hoàn toàn (đọc bản vẽ nhà mái ngói SVG, bản vẽ lắp Bộ ròng rọc &amp; vật liệu cơ khí).
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-tech_final_k1_exam-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-sky-600">Điểm cao</div><div id="dash-tech_final_k1_exam-highest" class="text-sm font-extrabold text-sky-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-tech_final_k1_exam-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('tech_final_k1_exam')" class="flex-1 py-2.5 px-3 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Thi Thử Đề Mới
+            </button>
+            <button onclick="openHistoryModal('app_stats_cong_nghe_ck1_exam', 'Đề Thi Thử Cuối Kì 1 - Công Nghệ 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -435,6 +855,96 @@
             <div class="flex gap-1 rounded-xl bg-slate-100 p-1"><button onclick="setDashboardSemester('k1')" id="dashboard-sem-k1" class="rounded-lg px-3 py-1.5 text-xs font-bold">Kì 1</button><button onclick="setDashboardSemester('k2')" id="dashboard-sem-k2" class="rounded-lg px-3 py-1.5 text-xs font-bold">Kì 2</button></div>
           </div>
           <p id="dashboard-handout-empty" class="mt-4 text-xs text-slate-500">Chưa có phiếu cô giáo cho học kì này.</p>
+          <div id="geo-ck1-materials" class="hidden mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="rounded-2xl border border-blue-200 bg-blue-50/40 p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wide text-blue-700">Phần Ôn Tập • Đề cương PDF</span>
+                <h5 class="mt-1 font-extrabold text-sm text-slate-900">Đề Cương Cuối Kì 1: Địa Lí 8</h5>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">24 câu trắc nghiệm + 3 câu tự luận bám sát 100% file đề cương THCS Nghĩa Tân.</p>
+              </div>
+              <button onclick="selectSubject('geo_final_k1')" class="w-full rounded-xl bg-blue-600 hover:bg-blue-700 text-white py-2 text-xs font-bold cursor-pointer transition">Ôn tập Đề cương</button>
+            </div>
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/40 p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wide text-emerald-700">Phần Thi Thử • Câu hỏi mới</span>
+                <h5 class="mt-1 font-extrabold text-sm text-slate-900">Đề Thi Thử Cuối Kì 1: Địa Lí 8</h5>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">24 câu trắc nghiệm + 2 câu tự luận mới cùng chủ đề, có bảng số liệu nhiệt độ.</p>
+              </div>
+              <button onclick="selectSubject('geo_final_k1_exam')" class="w-full rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white py-2 text-xs font-bold cursor-pointer transition">Vào Thi thử Đề mới</button>
+            </div>
+          </div>
+          <div id="sci-ck1-materials" class="hidden mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/40 p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wide text-emerald-700">Phần Ôn Tập • Đề cương PDF</span>
+                <h5 class="mt-1 font-extrabold text-sm text-slate-900">Đề Cương Cuối Kì 1: Khoa Học Tự Nhiên 8</h5>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">47 câu (30 TN + 17 Tự luận Lý–Hóa–Sinh) bám sát 100% file đề cương THCS Nghĩa Tân.</p>
+              </div>
+              <button onclick="selectSubject('khtn_final_k1')" class="w-full rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white py-2 text-xs font-bold cursor-pointer transition">Ôn tập Đề cương</button>
+            </div>
+            <div class="rounded-2xl border border-teal-200 bg-teal-50/40 p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wide text-teal-700">Phần Thi Thử • Câu hỏi mới</span>
+                <h5 class="mt-1 font-extrabold text-sm text-slate-900">Đề Thi Thử Cuối Kì 1: Khoa Học Tự Nhiên 8</h5>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">24 câu trắc nghiệm + 3 bài tự luận mới cùng chủ đề Lý (Bài 13–19), Hóa (Bài 2–5), Sinh (Bài 31, 33, 34).</p>
+              </div>
+              <button onclick="selectSubject('khtn_final_k1_exam')" class="w-full rounded-xl bg-teal-600 hover:bg-teal-700 text-white py-2 text-xs font-bold cursor-pointer transition">Vào Thi thử Đề mới</button>
+            </div>
+          </div>
+          <div id="his-ck1-materials" class="hidden mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="rounded-2xl border border-amber-200 bg-amber-50/40 p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wide text-amber-700">Phần Ôn Tập • Đề cương PDF</span>
+                <h5 class="mt-1 font-extrabold text-sm text-slate-900">Đề Cương Cuối Kì 1: Lịch Sử 8</h5>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">4 câu tự luận (kèm trục thời gian Mác – Ăng-ghen) + 21 câu trắc nghiệm bám sát 100% file đề cương THCS Nghĩa Tân.</p>
+              </div>
+              <button onclick="selectSubject('his_final_k1')" class="w-full rounded-xl bg-amber-600 hover:bg-amber-700 text-white py-2 text-xs font-bold cursor-pointer transition">Ôn tập Đề cương</button>
+            </div>
+            <div class="rounded-2xl border border-orange-200 bg-orange-50/40 p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wide text-orange-700">Phần Thi Thử • Câu hỏi mới</span>
+                <h5 class="mt-1 font-extrabold text-sm text-slate-900">Đề Thi Thử Cuối Kì 1: Lịch Sử 8</h5>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">24 câu trắc nghiệm + 3 câu tự luận mới theo đúng tỉ trọng 10% Bài 1–4 và 90% Bài 5–11.</p>
+              </div>
+              <button onclick="selectSubject('his_final_k1_exam')" class="w-full rounded-xl bg-orange-600 hover:bg-orange-700 text-white py-2 text-xs font-bold cursor-pointer transition">Vào Thi thử Đề mới</button>
+            </div>
+          </div>
+          <div id="gdcd-ck1-materials" class="hidden mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="rounded-2xl border border-rose-200 bg-rose-50/40 p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wide text-rose-700">Phần Ôn Tập • Đề cương PDF</span>
+                <h5 class="mt-1 font-extrabold text-sm text-slate-900">Đề Cương Cuối Kì 1: GDCD 8</h5>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">6 câu TN + 1 câu Đúng/Sai + 5 câu Tự luận đủ ý bám sát 100% file đề cương THCS Nghĩa Tân.</p>
+              </div>
+              <button onclick="selectSubject('gdcd_final_k1')" class="w-full rounded-xl bg-rose-600 hover:bg-rose-700 text-white py-2 text-xs font-bold cursor-pointer transition">Ôn tập Đề cương</button>
+            </div>
+            <div class="rounded-2xl border border-pink-200 bg-pink-50/40 p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wide text-pink-700">Phần Thi Thử • Câu hỏi mới</span>
+                <h5 class="mt-1 font-extrabold text-sm text-slate-900">Đề Thi Thử Cuối Kì 1: GDCD 8</h5>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">12 câu TN + 2 câu Đúng/Sai + 3 Tự luận mới hoàn toàn, bao phủ đủ Bài 1 đến Bài 5.</p>
+              </div>
+              <button onclick="selectSubject('gdcd_final_k1_exam')" class="w-full rounded-xl bg-pink-600 hover:bg-pink-700 text-white py-2 text-xs font-bold cursor-pointer transition">Vào Thi thử Đề mới</button>
+            </div>
+          </div>
+          <div id="tech-ck1-materials" class="hidden mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="rounded-2xl border border-cyan-200 bg-cyan-50/40 p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wide text-cyan-700">Phần Ôn Tập • Đề cương PDF</span>
+                <h5 class="mt-1 font-extrabold text-sm text-slate-900">Đề Cương Cuối Kì 1: Công Nghệ 8</h5>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">10 TN + 1 Đúng/Sai + 3 Tự luận Lý thuyết + 2 Bài tập đọc bản vẽ nhà &amp; lắp chuẩn THCS Nghĩa Tân.</p>
+              </div>
+              <button onclick="selectSubject('tech_final_k1')" class="w-full rounded-xl bg-cyan-600 hover:bg-cyan-700 text-white py-2 text-xs font-bold cursor-pointer transition">Ôn tập Đề cương</button>
+            </div>
+            <div class="rounded-2xl border border-sky-200 bg-sky-50/40 p-4 flex flex-col justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wide text-sky-700">Phần Thi Thử • Câu hỏi mới</span>
+                <h5 class="mt-1 font-extrabold text-sm text-slate-900">Đề Thi Thử Cuối Kì 1: Công Nghệ 8</h5>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">16 câu TN + 1 Đúng/Sai + 3 Tự luận mới hoàn toàn bao phủ đủ 6 chủ đề Cuối kì 1.</p>
+              </div>
+              <button onclick="selectSubject('tech_final_k1_exam')" class="w-full rounded-xl bg-sky-600 hover:bg-sky-700 text-white py-2 text-xs font-bold cursor-pointer transition">Vào Thi thử Đề mới</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -2004,10 +2514,20 @@
       en_extra_nouns_bo2: 'app_stats_tieng_anh_extra_nouns_bo2',
       en_extra_topic4_bo3: 'app_stats_tieng_anh_extra_topic4_bo3',
       sci: 'app_stats_khtn_8',
+      khtn_final_k1: 'app_stats_khtn_ck1',
+      khtn_final_k1_exam: 'app_stats_khtn_ck1_exam',
       tech: 'app_stats_cong_nghe_8',
+      tech_final_k1: 'app_stats_cong_nghe_ck1',
+      tech_final_k1_exam: 'app_stats_cong_nghe_ck1_exam',
       his: 'app_stats_lich_su_8',
+      his_final_k1: 'app_stats_lich_su_ck1',
+      his_final_k1_exam: 'app_stats_lich_su_ck1_exam',
       geo: 'app_stats_dia_li_8',
+      geo_final_k1: 'app_stats_dia_li_ck1',
+      geo_final_k1_exam: 'app_stats_dia_li_ck1_exam',
       gdcd: 'app_stats_gdcd_8',
+      gdcd_final_k1: 'app_stats_gdcd_ck1',
+      gdcd_final_k1_exam: 'app_stats_gdcd_ck1_exam',
       tin: 'app_stats_tin_hoc_8',
       math: 'app_stats_toan_8',
       van: 'app_stats_ngu_van_8'
@@ -2077,10 +2597,20 @@
     var EXAM_NOUNS_BO2_DATABASE = window.EXAM_NOUNS_BO2_DATABASE || [];
     var EXAM_TOPIC4_BO3_DATABASE = window.EXAM_TOPIC4_BO3_DATABASE || [];
     var SCIENCE_DATABASE = window.SCIENCE_DATABASE || [];
+    var SCIENCE_CK1_DATABASE = window.SCIENCE_CK1_DATABASE || [];
+    var SCIENCE_CK1_EXAM_DATABASE = window.SCIENCE_CK1_EXAM_DATABASE || [];
     var TECH_DATABASE = window.TECH_DATABASE || [];
+    var TECH_CK1_DATABASE = window.TECH_CK1_DATABASE || [];
+    var TECH_CK1_EXAM_DATABASE = window.TECH_CK1_EXAM_DATABASE || [];
     var HISTORY_DATABASE = window.HISTORY_DATABASE || [];
+    var HISTORY_CK1_DATABASE = window.HISTORY_CK1_DATABASE || [];
+    var HISTORY_CK1_EXAM_DATABASE = window.HISTORY_CK1_EXAM_DATABASE || [];
     var GEOGRAPHY_DATABASE = window.GEOGRAPHY_DATABASE || [];
+    var GEOGRAPHY_CK1_DATABASE = window.GEOGRAPHY_CK1_DATABASE || [];
+    var GEOGRAPHY_CK1_EXAM_DATABASE = window.GEOGRAPHY_CK1_EXAM_DATABASE || [];
     var GDCD_DATABASE = window.GDCD_DATABASE || [];
+    var GDCD_CK1_DATABASE = window.GDCD_CK1_DATABASE || [];
+    var GDCD_CK1_EXAM_DATABASE = window.GDCD_CK1_EXAM_DATABASE || [];
     var TIN_DATABASE = window.TIN_DATABASE || [];
     var MATH_DATABASE = window.MATH_DATABASE || [];
     var NGUVAN_DATABASE = window.NGUVAN_DATABASE || [];
@@ -2110,10 +2640,20 @@
       en_extra_nouns_bo2: { title: 'Học Thêm Tiếng Anh - Nouns & Quantifiers Bộ 2', badge: 'Học thêm • Bộ 2', dataset: EXAM_NOUNS_BO2_DATABASE, color: 'violet' },
       en_extra_topic4_bo3: { title: 'Học Thêm Tiếng Anh - Topic 4 Ethnic Groups Bộ 3', badge: 'Học thêm • Bộ 3', dataset: EXAM_TOPIC4_BO3_DATABASE, color: 'violet' },
       sci: { title: 'Đề Cương Khoa Học Tự Nhiên 8', badge: 'KHTN 8', dataset: SCIENCE_DATABASE, color: 'emerald' },
+      khtn_final_k1: { title: 'Đề Cương Ôn Tập Cuối Kì 1: Khoa Học Tự Nhiên 8 (Chuẩn PDF • THCS Nghĩa Tân)', badge: 'KHTN 8 • Đề cương CK1', dataset: SCIENCE_CK1_DATABASE, color: 'emerald' },
+      khtn_final_k1_exam: { title: 'Đề Thi Thử Cuối Kì 1: Khoa Học Tự Nhiên 8 (Đề Mới Cùng Chủ Đề)', badge: 'KHTN 8 • Thi thử CK1', dataset: SCIENCE_CK1_EXAM_DATABASE, color: 'teal' },
       tech: { title: 'Đề Cương Công Nghệ 8 (Bản vẽ kĩ thuật)', badge: 'Công Nghệ 8', dataset: TECH_DATABASE, color: 'cyan' },
+      tech_final_k1: { title: 'Đề Cương Ôn Tập Cuối Kì 1: Công Nghệ 8 (Chuẩn PDF • THCS Nghĩa Tân)', badge: 'Công Nghệ 8 • Đề cương CK1', dataset: TECH_CK1_DATABASE, color: 'cyan' },
+      tech_final_k1_exam: { title: 'Đề Thi Thử Cuối Kì 1: Công Nghệ 8 (Đề Mới Cùng Chủ Đề)', badge: 'Công Nghệ 8 • Thi thử CK1', dataset: TECH_CK1_EXAM_DATABASE, color: 'sky' },
       his: { title: 'Đề Cương Lịch Sử 8 (Bài 1 -> Bài 5)', badge: 'Lịch Sử 8', dataset: HISTORY_DATABASE, color: 'amber' },
+      his_final_k1: { title: 'Đề Cương Ôn Tập Cuối Kì 1: Lịch Sử 8 (Chuẩn PDF • THCS Nghĩa Tân)', badge: 'Lịch Sử 8 • Đề cương CK1', dataset: HISTORY_CK1_DATABASE, color: 'amber' },
+      his_final_k1_exam: { title: 'Đề Thi Thử Cuối Kì 1: Lịch Sử 8 (Đề Mới Cùng Chủ Đề)', badge: 'Lịch Sử 8 • Thi thử CK1', dataset: HISTORY_CK1_EXAM_DATABASE, color: 'orange' },
       geo: { title: 'Đề Cương Địa Lí 8 (Bài 1, 2, 3)', badge: 'Địa Lí 8', dataset: GEOGRAPHY_DATABASE, color: 'blue' },
+      geo_final_k1: { title: 'Đề Cương Ôn Tập Cuối Kì 1: Địa Lí 8 (Chuẩn PDF • THCS Nghĩa Tân)', badge: 'Địa Lí 8 • Đề cương CK1', dataset: GEOGRAPHY_CK1_DATABASE, color: 'blue' },
+      geo_final_k1_exam: { title: 'Đề Thi Thử Cuối Kì 1: Địa Lí 8 (Đề Mới Cùng Chủ Đề)', badge: 'Địa Lí 8 • Thi thử CK1', dataset: GEOGRAPHY_CK1_EXAM_DATABASE, color: 'emerald' },
       gdcd: { title: 'Đề Cương Giáo Dục Công Dân 8', badge: 'GDCD 8', dataset: GDCD_DATABASE, color: 'rose' },
+      gdcd_final_k1: { title: 'Đề Cương Ôn Tập Cuối Kì 1: GDCD 8 (Chuẩn PDF • THCS Nghĩa Tân)', badge: 'GDCD 8 • Đề cương CK1', dataset: GDCD_CK1_DATABASE, color: 'rose' },
+      gdcd_final_k1_exam: { title: 'Đề Thi Thử Cuối Kì 1: GDCD 8 (Đề Mới Cùng Chủ Đề)', badge: 'GDCD 8 • Thi thử CK1', dataset: GDCD_CK1_EXAM_DATABASE, color: 'pink' },
       tin: { title: 'Đề Cương Tin Học 8 (Lịch sử máy tính & Thông tin số)', badge: 'Tin Học 8', dataset: TIN_DATABASE, color: 'purple' },
       math: { title: 'Đề Cương Toán 8 (Đại số & Hình học giữa kì 1)', badge: 'Toán 8', dataset: MATH_DATABASE, color: 'teal' },
       van: { title: 'Đề Cương Ngữ Văn 8 (Văn bản & Đọc hiểu)', badge: 'Ngữ Văn 8', dataset: NGUVAN_DATABASE, color: 'pink' }
@@ -2156,11 +2696,11 @@
     function renderLearningSubjectCards() {
       const subjects = [
         { key: 'en', name: 'Tiếng Anh 8', icon: '🇬🇧', iconTone: 'bg-indigo-50 text-indigo-600', hoverTone: 'hover:border-indigo-400', detail: 'SGK/SBT • Phiếu cô giáo' },
-        { key: 'sci', name: 'Khoa học tự nhiên 8', icon: '🧪', iconTone: 'bg-emerald-50 text-emerald-600', hoverTone: 'hover:border-emerald-400', detail: 'Chưa có SGK/SBT riêng' },
-        { key: 'tech', name: 'Công nghệ 8', icon: '⚙️', iconTone: 'bg-cyan-50 text-cyan-600', hoverTone: 'hover:border-cyan-400', detail: 'Chưa có SGK/SBT riêng' },
-        { key: 'his', name: 'Lịch sử 8', icon: '📜', iconTone: 'bg-amber-50 text-amber-600', hoverTone: 'hover:border-amber-400', detail: 'Chưa có SGK/SBT riêng' },
-        { key: 'geo', name: 'Địa lí 8', icon: '🌏', iconTone: 'bg-blue-50 text-blue-600', hoverTone: 'hover:border-blue-400', detail: 'Chưa có SGK/SBT riêng' },
-        { key: 'gdcd', name: 'Giáo dục công dân 8', icon: '⚖️', iconTone: 'bg-rose-50 text-rose-600', hoverTone: 'hover:border-rose-400', detail: 'Chưa có SGK/SBT riêng' },
+        { key: 'sci', name: 'Khoa học tự nhiên 8', icon: '🧪', iconTone: 'bg-emerald-50 text-emerald-600', hoverTone: 'hover:border-emerald-400', detail: 'Đề cương & Thi thử Cuối kì 1' },
+        { key: 'tech', name: 'Công nghệ 8', icon: '⚙️', iconTone: 'bg-cyan-50 text-cyan-600', hoverTone: 'hover:border-cyan-400', detail: 'Đề cương & Thi thử Cuối kì 1' },
+        { key: 'his', name: 'Lịch sử 8', icon: '📜', iconTone: 'bg-amber-50 text-amber-600', hoverTone: 'hover:border-amber-400', detail: 'Đề cương & Thi thử Cuối kì 1' },
+        { key: 'geo', name: 'Địa lí 8', icon: '🌏', iconTone: 'bg-blue-50 text-blue-600', hoverTone: 'hover:border-blue-400', detail: 'Đề cương & Thi thử Cuối kì 1' },
+        { key: 'gdcd', name: 'Giáo dục công dân 8', icon: '⚖️', iconTone: 'bg-rose-50 text-rose-600', hoverTone: 'hover:border-rose-400', detail: 'Đề cương & Thi thử Cuối kì 1' },
         { key: 'tin', name: 'Tin học 8', icon: '💻', iconTone: 'bg-purple-50 text-purple-600', hoverTone: 'hover:border-purple-400', detail: 'Chưa có SGK/SBT riêng' },
         { key: 'math', name: 'Toán 8', icon: '📐', iconTone: 'bg-teal-50 text-teal-600', hoverTone: 'hover:border-teal-400', detail: 'Chưa có SGK/SBT riêng' },
         { key: 'van', name: 'Ngữ văn 8', icon: '📖', iconTone: 'bg-pink-50 text-pink-600', hoverTone: 'hover:border-pink-400', detail: 'Chưa có SGK/SBT riêng' }
@@ -2263,6 +2803,11 @@
       setDashboardVisible('dashboard-subject-detail', false);
       setDashboardVisible('english-extra-materials', false);
       setDashboardVisible('english-exam-materials', false);
+      setDashboardVisible('geo-ck1-materials', false);
+      setDashboardVisible('sci-ck1-materials', false);
+      setDashboardVisible('his-ck1-materials', false);
+      setDashboardVisible('gdcd-ck1-materials', false);
+      setDashboardVisible('tech-ck1-materials', false);
       setDashboardVisible('dashboard-handout-empty', false);
       setDashboardVisible('learning-subjects-section', true);
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -2310,7 +2855,12 @@
       });
       setDashboardVisible('english-extra-materials', subjectKey === 'en');
       setDashboardVisible('english-exam-materials', subjectKey === 'en');
-      setDashboardVisible('dashboard-handout-empty', subjectKey !== 'en');
+      setDashboardVisible('geo-ck1-materials', subjectKey === 'geo');
+      setDashboardVisible('sci-ck1-materials', subjectKey === 'sci');
+      setDashboardVisible('his-ck1-materials', subjectKey === 'his');
+      setDashboardVisible('gdcd-ck1-materials', subjectKey === 'gdcd');
+      setDashboardVisible('tech-ck1-materials', subjectKey === 'tech');
+      setDashboardVisible('dashboard-handout-empty', subjectKey !== 'en' && subjectKey !== 'geo' && subjectKey !== 'sci' && subjectKey !== 'his' && subjectKey !== 'gdcd' && subjectKey !== 'tech');
       dashboardEl('dashboard-handout-empty').textContent = `Chưa có phiếu cô giáo cho ${subject.badge} ở kì 1.`;
       dashboardEl('dashboard-sem-k1').className = 'rounded-lg px-3 py-1.5 text-xs font-bold bg-white text-violet-700 shadow-sm';
       dashboardEl('dashboard-sem-k2').className = 'rounded-lg px-3 py-1.5 text-xs font-bold text-slate-500 hover:text-slate-800';
@@ -2325,10 +2875,20 @@
       dashboardEl('dashboard-sem-k1').className = `rounded-lg px-3 py-1.5 text-xs font-bold ${isK1 ? 'bg-white text-violet-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'}`;
       dashboardEl('dashboard-sem-k2').className = `rounded-lg px-3 py-1.5 text-xs font-bold ${!isK1 ? 'bg-white text-violet-700 shadow-sm' : 'text-slate-500 hover:text-slate-800'}`;
       const hasEnglishHandouts = dashboardSubjectKey === 'en' && isK1;
+      const hasGeoHandouts = dashboardSubjectKey === 'geo' && isK1;
+      const hasSciHandouts = dashboardSubjectKey === 'sci' && isK1;
+      const hasHisHandouts = dashboardSubjectKey === 'his' && isK1;
+      const hasGdcdHandouts = dashboardSubjectKey === 'gdcd' && isK1;
+      const hasTechHandouts = dashboardSubjectKey === 'tech' && isK1;
       setDashboardVisible('english-extra-materials', hasEnglishHandouts);
       setDashboardVisible('english-exam-materials', hasEnglishHandouts);
-      setDashboardVisible('dashboard-handout-empty', !hasEnglishHandouts);
-      if (!hasEnglishHandouts) {
+      setDashboardVisible('geo-ck1-materials', hasGeoHandouts);
+      setDashboardVisible('sci-ck1-materials', hasSciHandouts);
+      setDashboardVisible('his-ck1-materials', hasHisHandouts);
+      setDashboardVisible('gdcd-ck1-materials', hasGdcdHandouts);
+      setDashboardVisible('tech-ck1-materials', hasTechHandouts);
+      setDashboardVisible('dashboard-handout-empty', !hasEnglishHandouts && !hasGeoHandouts && !hasSciHandouts && !hasHisHandouts && !hasGdcdHandouts && !hasTechHandouts);
+      if (!hasEnglishHandouts && !hasGeoHandouts && !hasSciHandouts && !hasHisHandouts && !hasGdcdHandouts && !hasTechHandouts) {
         const subject = SUBJECT_MAP[dashboardSubjectKey];
         dashboardEl('dashboard-handout-empty').textContent = `Chưa có phiếu cô giáo cho ${subject ? subject.badge : 'môn học'} ở kì ${isK1 ? '1' : '2'}.`;
       }
@@ -2467,10 +3027,18 @@
         en_extra_nouns_bo2: window.EXAM_NOUNS_BO2_DATABASE,
         en_extra_topic4_bo3: window.EXAM_TOPIC4_BO3_DATABASE,
         sci: window.SCIENCE_DATABASE,
+        khtn_final_k1: window.SCIENCE_CK1_DATABASE,
+        khtn_final_k1_exam: window.SCIENCE_CK1_EXAM_DATABASE,
         tech: window.TECH_DATABASE,
         his: window.HISTORY_DATABASE,
+        his_final_k1: window.HISTORY_CK1_DATABASE,
+        his_final_k1_exam: window.HISTORY_CK1_EXAM_DATABASE,
         geo: window.GEOGRAPHY_DATABASE,
+        geo_final_k1: window.GEOGRAPHY_CK1_DATABASE,
+        geo_final_k1_exam: window.GEOGRAPHY_CK1_EXAM_DATABASE,
         gdcd: window.GDCD_DATABASE,
+        gdcd_final_k1: window.GDCD_CK1_DATABASE,
+        gdcd_final_k1_exam: window.GDCD_CK1_EXAM_DATABASE,
         tin: window.TIN_DATABASE,
         math: window.MATH_DATABASE,
         van: window.NGUVAN_DATABASE
