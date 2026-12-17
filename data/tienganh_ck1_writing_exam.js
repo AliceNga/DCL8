@@ -1,10 +1,11 @@
 // =========================================================================
 // DATA: TIẾNG ANH 8 - ĐỀ THI WRITING & NGỮ PHÁP ÔN HỌC KÌ 1 (CHUYÊN ĐỀ VIẾT)
 // Xây dựng bám sát 100% 15 câu Writing (Ms Hoa Mơ) + Practice Writing 2 (Đề 1 & Đề 2)
-// Tổng 76 câu chuẩn mực:
+// Tổng 106 câu chuẩn mực:
 //   - Part I: Rewrite the Sentences (25 câu - 9 câu ôn + 16 câu Đề 1 & Đề 2)
 //   - Part II: Write Complete Sentences from Prompts (36 câu - 12 câu ôn + 24 câu Đề 1 & Đề 2)
 //   - Part III: Grammar Traps & Distinctions (15 câu - phủ 100% bẫy & mẹo ngữ pháp 2 file)
+//   - Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu - mỗi cấu trúc 2 câu, từ vựng Units 1–5)
 // =========================================================================
 
 window.ENGLISH_CK1_WRITING_EXAM_DATABASE = [
@@ -1032,5 +1033,428 @@ window.ENGLISH_CK1_WRITING_EXAM_DATABASE.push(
       { text: 'Most student enjoy outdoor activities, and most of students in my class play badminton.', isCorrect: false }
     ],
     explanation: 'Giải thích ở Đề 2 (Câu 19): dùng <strong>Most + danh từ số nhiều</strong> khi nói chung (<em>Most students</em>), và dùng <strong>Most of the + danh từ số nhiều</strong> khi chỉ nhóm xác định (<em>most of the students in my class</em>).'
+  },
+
+  // =========================================================================
+  // PART IV: LUYỆN NHỚ 15 CẤU TRÚC TRỌNG TÂM (MỖI CẤU TRÚC 2 CÂU • UNITS 1–5)
+  // =========================================================================
+  // --- Cấu trúc 1: not as + adj/adv + as (Q77–78) ---
+  {
+    id: 'en_ck1_writing_77',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '77. (Cấu trúc 1: not as ... as • Unit 2) Rewrite without changing the meaning:<br><em>“City streets are noisier than village lanes.”</em> <strong>(as)</strong>',
+    options: [
+      { text: 'Village lanes are not as noisy as city streets.', isCorrect: true },
+      { text: 'Village lanes are not as noisier as city streets.', isCorrect: false },
+      { text: 'City streets are not as noisy as village lanes.', isCorrect: false },
+      { text: 'Village lanes aren’t as noisily than city streets.', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 1: not as + adj/adv + as</strong> (không ... bằng). Đưa <em>Village lanes</em> lên đầu và dùng tính từ nguyên mẫu <em>noisy</em> giữa <em>as ... as</em>.'
+  },
+  {
+    id: 'en_ck1_writing_78',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '78. (Cấu trúc 1: not as ... as • Unit 1 & 3) Choose the correct answer:<br><em>“Playing chess alone online isn’t ______ playing face-to-face at the school chess club.”</em>',
+    options: [
+      { text: 'as exciting as', isCorrect: true },
+      { text: 'more exciting as', isCorrect: false },
+      { text: 'as excitedly as', isCorrect: false },
+      { text: 'so exciting than', isCorrect: false }
+    ],
+    explanation: 'Sau động từ <em>to be (isn’t)</em> dùng tính từ nguyên mẫu <em>exciting</em> trong khung <strong>not as / so + adj + as</strong>.'
+  },
+
+  // --- Cấu trúc 2: more + adj/adv + than (Q79–80) ---
+  {
+    id: 'en_ck1_writing_79',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '79. (Cấu trúc 2: more + adj/adv + than • Unit 3) Choose the correct answer:<br><em>“With support from his parents, Minh dealt with exam pressure ______ than last semester.”</em>',
+    options: [
+      { text: 'more calmly', isCorrect: true },
+      { text: 'more calm', isCorrect: false },
+      { text: 'calmly than', isCorrect: false },
+      { text: 'most calmly', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 2: more + adv/adj + than</strong>. Bổ nghĩa cho động từ thường <em>dealt with</em> dùng trạng từ dài <strong>more calmly</strong>.'
+  },
+  {
+    id: 'en_ck1_writing_80',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '80. (Cấu trúc 2: more + adj/adv + than • Unit 4) Rewrite without changing the meaning:<br><em>“Traditional stilt houses aren’t as convenient as modern apartments.”</em> <strong>(more)</strong>',
+    options: [
+      { text: 'Modern apartments are more convenient than traditional stilt houses.', isCorrect: true },
+      { text: 'Traditional stilt houses are more convenient than modern apartments.', isCorrect: false },
+      { text: 'Modern apartments are convenienter than traditional stilt houses.', isCorrect: false },
+      { text: 'Modern apartments is more convenient than traditional stilt houses.', isCorrect: false }
+    ],
+    explanation: 'Chuyển so sánh không bằng sang so sánh hơn với tính từ dài: <strong>Modern apartments are more convenient than traditional stilt houses.</strong>'
+  },
+
+  // --- Cấu trúc 3: a few = not many (Q81–82) ---
+  {
+    id: 'en_ck1_writing_81',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '81. (Cấu trúc 3: only a few = not many • Unit 4) Rewrite without changing the meaning:<br><em>“There are only a few communal houses left in this highland district.”</em> <strong>(many)</strong>',
+    options: [
+      { text: 'There aren’t many communal houses left in this highland district.', isCorrect: true },
+      { text: 'There isn’t many communal houses left in this highland district.', isCorrect: false },
+      { text: 'There aren’t much communal houses left in this highland district.', isCorrect: false },
+      { text: 'There are many communal houses left in this highland district.', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 3: only a few = not many</strong>. Danh từ đếm được số nhiều <em>communal houses</em> đi với <strong>There aren’t many...</strong>.'
+  },
+  {
+    id: 'en_ck1_writing_82',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '82. (Cấu trúc 3: only a few = not many • Unit 4 & 5) Rewrite without changing the meaning:<br><em>“Only a few young artisans know how to weave traditional brocade.”</em> <strong>(many)</strong>',
+    options: [
+      { text: 'Not many young artisans know how to weave traditional brocade.', isCorrect: true },
+      { text: 'Not much young artisans know how to weave traditional brocade.', isCorrect: false },
+      { text: 'Many young artisans know how to weave traditional brocade.', isCorrect: false },
+      { text: 'Not many young artisan knows how to weave traditional brocade.', isCorrect: false }
+    ],
+    explanation: '<strong>Only a few + danh từ số nhiều = Not many + danh từ số nhiều</strong> (<em>Not many young artisans know...</em>).'
+  },
+
+  // --- Cấu trúc 4: be keen on + V-ing (Q83–84) ---
+  {
+    id: 'en_ck1_writing_83',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '83. (Cấu trúc 4: be keen on + V-ing • Unit 1) Choose the correct answer:<br><em>“In her leisure time, Mai is keen ______ origami paper flowers to decorate her room.”</em>',
+    options: [
+      { text: 'on folding', isCorrect: true },
+      { text: 'in folding', isCorrect: false },
+      { text: 'on fold', isCorrect: false },
+      { text: 'at folding', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 4: be keen on + V-ing</strong> (yêu thích/say mê làm gì, cùng nhóm với <em>be interested in / fond of / crazy about</em>).'
+  },
+  {
+    id: 'en_ck1_writing_84',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '84. (Cấu trúc 4: be keen on + V-ing • Unit 5) Rewrite without changing the meaning:<br><em>“Foreign tourists really enjoy watching traditional lion dances during Tet.”</em> <strong>(keen)</strong>',
+    options: [
+      { text: 'Foreign tourists are really keen on watching traditional lion dances during Tet.', isCorrect: true },
+      { text: 'Foreign tourists really keen on watching traditional lion dances during Tet.', isCorrect: false },
+      { text: 'Foreign tourists are really keen in watching traditional lion dances during Tet.', isCorrect: false },
+      { text: 'Foreign tourists are really keen on watch traditional lion dances during Tet.', isCorrect: false }
+    ],
+    explanation: '<em>enjoy + V-ing</em> chuyển thành <strong>be keen on + V-ing</strong> (nhớ chia đầy đủ động từ <em>to be</em> là <strong>are</strong>).'
+  },
+
+  // --- Cấu trúc 5: would rather V than V (Q85–86) ---
+  {
+    id: 'en_ck1_writing_85',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '85. (Cấu trúc 5: would rather V than V • Unit 1) Choose the correct answer:<br><em>“On rainy weekends, Phong would rather ______ DIY puzzles at home than ______ out.”</em>',
+    options: [
+      { text: 'do / go', isCorrect: true },
+      { text: 'doing / going', isCorrect: false },
+      { text: 'to do / to go', isCorrect: false },
+      { text: 'do / going', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 5: would rather + V (nguyên thể) + than + V (nguyên thể)</strong>.'
+  },
+  {
+    id: 'en_ck1_writing_86',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '86. (Cấu trúc 5: would rather V than V • Unit 3) Rewrite without changing the meaning:<br><em>“Many teenagers prefer joining a school sports club to surfing social media.”</em> <strong>(rather)</strong>',
+    options: [
+      { text: 'Many teenagers would rather join a school sports club than surf social media.', isCorrect: true },
+      { text: 'Many teenagers would rather joining a school sports club than surfing social media.', isCorrect: false },
+      { text: 'Many teenagers would rather join a school sports club to surf social media.', isCorrect: false },
+      { text: 'Many teenagers rather would join a school sports club than surf social media.', isCorrect: false }
+    ],
+    explanation: 'Chuyển ngược từ <em>prefer V1-ing to V2-ing</em> sang <strong>would rather V1 than V2</strong> (hai động từ nguyên thể <em>join ... than surf</em>).'
+  },
+
+  // --- Cấu trúc 6: prefer V-ing to V-ing (Q87–88) ---
+  {
+    id: 'en_ck1_writing_87',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '87. (Cấu trúc 6: prefer V-ing to V-ing • Unit 2) Choose the correct answer:<br><em>“Village children prefer ______ kites on the vast paddy fields ______ playing computer games.”</em>',
+    options: [
+      { text: 'flying / to', isCorrect: true },
+      { text: 'flying / than', isCorrect: false },
+      { text: 'fly / to', isCorrect: false },
+      { text: 'to fly / than', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 6: prefer + V1-ing + to + V2-ing</strong> (tuyệt đối dùng giới từ <strong>to</strong>, không dùng <em>than</em>).'
+  },
+  {
+    id: 'en_ck1_writing_88',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '88. (Cấu trúc 6: prefer V-ing to V-ing • Unit 5) Write a complete sentence from the prompts:<br><em>“My grandparents / prefer / celebrate / Tet / hometown / to / travel / abroad.”</em>',
+    options: [
+      { text: 'My grandparents prefer celebrating Tet in their hometown to travelling abroad.', isCorrect: true },
+      { text: 'My grandparents prefer celebrating Tet in their hometown than travelling abroad.', isCorrect: false },
+      { text: 'My grandparents prefers celebrating Tet in hometown to travel abroad.', isCorrect: false },
+      { text: 'My grandparents prefer to celebrate Tet in their hometown to travelling abroad.', isCorrect: false }
+    ],
+    explanation: '<em>My grandparents</em> số nhiều chia <strong>prefer + celebrating ... to + travelling</strong>.'
+  },
+
+  // --- Cấu trúc 7: more + adv + than (Q89–90) ---
+  {
+    id: 'en_ck1_writing_89',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '89. (Cấu trúc 7: more + adv + than • Unit 3) Rewrite without changing the meaning:<br><em>“Lan is a more confident presenter at the English club than her classmate.”</em> <strong>(presents)</strong>',
+    options: [
+      { text: 'Lan presents more confidently at the English club than her classmate does.', isCorrect: true },
+      { text: 'Lan presents more confident at the English club than her classmate does.', isCorrect: false },
+      { text: 'Lan presents confidently than her classmate does at the English club.', isCorrect: false },
+      { text: 'Lan presents more confidently at the English club than her classmate is.', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 7: V + more + adv + than + S + do/does</strong>. Tính từ <em>confident</em> đổi thành trạng từ <strong>more confidently</strong> và dùng <em>does</em> thay cho <em>presents</em>.'
+  },
+  {
+    id: 'en_ck1_writing_90',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '90. (Cấu trúc 7: more + adv + than • Unit 4 & 5) Choose the correct answer:<br><em>“The local craftspeople weave bamboo baskets ______ than young apprentices do.”</em>',
+    options: [
+      { text: 'more skilfully', isCorrect: true },
+      { text: 'more skilful', isCorrect: false },
+      { text: 'skilfuler', isCorrect: false },
+      { text: 'most skilfully', isCorrect: false }
+    ],
+    explanation: 'Bổ nghĩa cho động từ <em>weave</em> ở dạng so sánh hơn dùng trạng từ dài: <strong>more skilfully (than)</strong>.'
+  },
+
+  // --- Cấu trúc 8: Mệnh lệnh thức + ; otherwise, + S + will + V (Q91–92) ---
+  {
+    id: 'en_ck1_writing_91',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '91. (Cấu trúc 8: otherwise • Unit 3) Rewrite without changing the meaning:<br><em>“If you don’t turn off phone notifications while studying, you won’t concentrate on your homework.”</em> <strong>(otherwise)</strong>',
+    options: [
+      { text: 'Turn off phone notifications while studying; otherwise, you won’t concentrate on your homework.', isCorrect: true },
+      { text: 'Turning off phone notifications while studying; otherwise, you won’t concentrate on your homework.', isCorrect: false },
+      { text: 'If you turn off phone notifications while studying; otherwise, you won’t concentrate on your homework.', isCorrect: false },
+      { text: 'Don’t turn off phone notifications while studying; otherwise, you won’t concentrate on your homework.', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 8: Mệnh lệnh thức (V nguyên thể) + ; otherwise, + S + will/won’t + V</strong>.'
+  },
+  {
+    id: 'en_ck1_writing_92',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '92. (Cấu trúc 8: otherwise • Unit 5) Choose the correct connector:<br><em>“Follow the table manners carefully; ______, you may offend the elderly hosts.”</em>',
+    options: [
+      { text: 'otherwise', isCorrect: true },
+      { text: 'however', isCorrect: false },
+      { text: 'therefore', isCorrect: false },
+      { text: 'moreover', isCorrect: false }
+    ],
+    explanation: '<strong>otherwise</strong> (= nếu không thì) đứng sau dấu chấm phẩy để nối lời khuyên/mệnh lệnh với hậu quả có thể xảy ra.'
+  },
+
+  // --- Cấu trúc 9: WH + do/does + S + V? (Q93–94) ---
+  {
+    id: 'en_ck1_writing_93',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '93. (Cấu trúc 9: WH + do/does + S + V? • Unit 4) Write a complete sentence from the prompts:<br><em>“What / the Thai / often / use / make / five-colour sticky rice?”</em>',
+    options: [
+      { text: 'What do the Thai often use to make five-colour sticky rice?', isCorrect: true },
+      { text: 'What does the Thai often use to make five-colour sticky rice?', isCorrect: false },
+      { text: 'What do the Thai often uses making five-colour sticky rice?', isCorrect: false },
+      { text: 'What are the Thai often use to make five-colour sticky rice?', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 9: WH + do/does + S + V?</strong> Tên cộng đồng dân tộc <em>the Thai</em> (cũng như <em>the Tay, the Hmong, the Ede</em>) là chủ ngữ số nhiều nên dùng <strong>do</strong>.'
+  },
+  {
+    id: 'en_ck1_writing_94',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '94. (Cấu trúc 9: WH + do/does + S + V? • Unit 5) Write a complete sentence from the prompts:<br><em>“When / Vietnamese families / usually / put up / the Tet bamboo pole?”</em>',
+    options: [
+      { text: 'When do Vietnamese families usually put up the Tet bamboo pole?', isCorrect: true },
+      { text: 'When does Vietnamese families usually put up the Tet bamboo pole?', isCorrect: false },
+      { text: 'When are Vietnamese families usually put up the Tet bamboo pole?', isCorrect: false },
+      { text: 'When do Vietnamese family usually puts up Tet bamboo pole?', isCorrect: false }
+    ],
+    explanation: 'Chủ ngữ số nhiều <em>Vietnamese families</em> mượn trợ động từ <strong>do</strong> và giữ động từ nguyên thể <em>put up</em>.'
+  },
+
+  // --- Cấu trúc 10: adj-er / more adj + than (Q95–96) ---
+  {
+    id: 'en_ck1_writing_95',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '95. (Cấu trúc 10: adj-er / more adj + than • Unit 2) Write a complete sentence from the prompts:<br><em>“Life / orchard / be / quiet / and / peaceful / than / life / town.”</em>',
+    options: [
+      { text: 'Life in an orchard is quieter and more peaceful than life in a town.', isCorrect: true },
+      { text: 'Life in orchard is more quiet and peacefuler than life in town.', isCorrect: false },
+      { text: 'Life in an orchard are quieter and more peaceful than life in a town.', isCorrect: false },
+      { text: 'Life in an orchard is more quieter and peaceful than life in a town.', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 10: adj-er / more adj + than</strong>. Tính từ ngắn <em>quiet</em> → <strong>quieter</strong>; tính từ dài <em>peaceful</em> → <strong>more peaceful</strong>.'
+  },
+  {
+    id: 'en_ck1_writing_96',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '96. (Cấu trúc 10: adj-er / more adj + than • Unit 4) Write a complete sentence from the prompts:<br><em>“Terraced fields / mountain slopes / be / steep / than / paddy fields / delta.”</em>',
+    options: [
+      { text: 'Terraced fields on mountain slopes are steeper than paddy fields in the delta.', isCorrect: true },
+      { text: 'Terraced fields on mountain slopes is more steep than paddy fields in the delta.', isCorrect: false },
+      { text: 'Terraced fields on mountain slopes are more steeper than paddy fields in delta.', isCorrect: false },
+      { text: 'Terraced fields in mountain slopes steep than paddy fields on delta.', isCorrect: false }
+    ],
+    explanation: '<em>Terraced fields</em> số nhiều chia <strong>are</strong>; tính từ ngắn <em>steep</em> → <strong>steeper</strong> (không viết <em>more steeper</em>).'
+  },
+
+  // --- Cấu trúc 11: by + V-ing (Q97–98) ---
+  {
+    id: 'en_ck1_writing_97',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '97. (Cấu trúc 11: by + V-ing • Unit 5) Choose the correct answer:<br><em>“Family members can strengthen family bonds ______ traditional meals together every weekend.”</em>',
+    options: [
+      { text: 'by sharing', isCorrect: true },
+      { text: 'by share', isCorrect: false },
+      { text: 'with share', isCorrect: false },
+      { text: 'for share', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 11: by + V-ing</strong> (= bằng cách làm gì) dùng diễn tả phương thức: <strong>by sharing</strong>.'
+  },
+  {
+    id: 'en_ck1_writing_98',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '98. (Cấu trúc 11: by + V-ing • Unit 3) Write a complete sentence from the prompts:<br><em>“Students / can / reduce / school pressure / by / join / arts and crafts clubs.”</em>',
+    options: [
+      { text: 'Students can reduce school pressure by joining arts and crafts clubs.', isCorrect: true },
+      { text: 'Students can reduce school pressure by join arts and crafts clubs.', isCorrect: false },
+      { text: 'Students can to reduce school pressure by joining arts and crafts club.', isCorrect: false },
+      { text: 'Students can reduce school pressure by joined arts and crafts clubs.', isCorrect: false }
+    ],
+    explanation: 'Sau động từ khuyết thiếu <em>can + V nguyên thể (reduce)</em> và sau giới từ <em>by</em> luôn dùng V-ing (<strong>by joining</strong>).'
+  },
+
+  // --- Cấu trúc 12: It is + adj + for sb + to V (Q99–100) ---
+  {
+    id: 'en_ck1_writing_99',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '99. (Cấu trúc 12: It is + adj + for sb + to V • Unit 5) Write a complete sentence from the prompts:<br><em>“It / be / polite / children / hand / bowls / elders / both hands.”</em>',
+    options: [
+      { text: 'It is polite for children to hand bowls to elders with both hands.', isCorrect: true },
+      { text: 'It is polite of children hand bowls to elders with both hands.', isCorrect: false },
+      { text: 'It is polite for children handing bowls to elders by both hands.', isCorrect: false },
+      { text: 'It is polite to children to hand bowls to elders with both hands.', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 12: It is + adj + for + O + to + V</strong>: <em>It is polite for children to hand bowls to elders with both hands.</em>'
+  },
+  {
+    id: 'en_ck1_writing_100',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '100. (Cấu trúc 12: It is + adj + for sb + to V • Unit 4) Choose the correct answer:<br><em>“It is meaningful for young people ______ the rich cultural traditions of Vietnam’s 54 ethnic groups.”</em>',
+    options: [
+      { text: 'to preserve', isCorrect: true },
+      { text: 'preserving', isCorrect: false },
+      { text: 'preserve', isCorrect: false },
+      { text: 'preserved', isCorrect: false }
+    ],
+    explanation: 'Theo mẫu câu giả chủ ngữ <strong>It is + adj + for somebody + to V</strong>, cần động từ nguyên mẫu có <em>to</em> là <strong>to preserve</strong>.'
+  },
+
+  // --- Cấu trúc 13: ought to + V (Q101–102) ---
+  {
+    id: 'en_ck1_writing_101',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '101. (Cấu trúc 13: ought to + V • Unit 3) Choose the correct answer:<br><em>“Teenagers ______ classmates on social media; instead, they should build a friendly school forum.”</em>',
+    options: [
+      { text: 'ought not to bully', isCorrect: true },
+      { text: 'ought not bully', isCorrect: false },
+      { text: 'ought to not bullying', isCorrect: false },
+      { text: 'don’t ought to bully', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 13: ought to + V</strong> và dạng phủ định chuẩn là <strong>ought not to + V (nguyên thể)</strong>.'
+  },
+  {
+    id: 'en_ck1_writing_102',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '102. (Cấu trúc 13: ought to + V • Unit 5) Write a complete sentence from the prompts:<br><em>“Young generations / ought / respect / local customs / and / pass / them / down.”</em>',
+    options: [
+      { text: 'Young generations ought to respect local customs and pass them down.', isCorrect: true },
+      { text: 'Young generations ought respect local customs and pass them down.', isCorrect: false },
+      { text: 'Young generations ought to respecting local customs and passing them down.', isCorrect: false },
+      { text: 'Young generations oughts to respect local customs and pass them down.', isCorrect: false }
+    ],
+    explanation: '<em>ought</em> là động từ khuyết thiếu không thêm <em>-s</em>, luôn đi kèm <strong>ought to + V nguyên thể</strong>.'
+  },
+
+  // --- Cấu trúc 14: be made from / of (Q103–104) ---
+  {
+    id: 'en_ck1_writing_103',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '103. (Cấu trúc 14: be made of • Unit 4) Choose the correct preposition:<br><em>“The high posts of a Tay stilt house are made ______ strong timber and bamboo.”</em>',
+    options: [
+      { text: 'of', isCorrect: true },
+      { text: 'from', isCorrect: false },
+      { text: 'by', isCorrect: false },
+      { text: 'into', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 14: be made of</strong> dùng khi chất liệu (<em>gỗ, tre</em>) vẫn giữ nguyên hình dạng và nhận biết trực tiếp được ở sản phẩm.'
+  },
+  {
+    id: 'en_ck1_writing_104',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '104. (Cấu trúc 14: be made from • Unit 5) Choose the correct preposition:<br><em>“Traditional Chung cakes for Tet are made ______ glutinous rice, mung beans, and pork.”</em>',
+    options: [
+      { text: 'from', isCorrect: true },
+      { text: 'of', isCorrect: false },
+      { text: 'in', isCorrect: false },
+      { text: 'at', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 14: be made from</strong> dùng khi nguyên liệu gốc (<em>gạo nếp, đỗ xanh, thịt</em>) đã được nấu chín, biến đổi thành món ăn hoàn chỉnh.'
+  },
+
+  // --- Cấu trúc 15: It takes/took sb + time + to V (Q105–106) ---
+  {
+    id: 'en_ck1_writing_105',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '105. (Cấu trúc 15: It takes sb + time + to V • Unit 2) Write a complete sentence from the prompts:<br><em>“Every afternoon, / it / take / buffalo boys / two hours / herd / cattle / the pasture.”</em>',
+    options: [
+      { text: 'Every afternoon, it takes the buffalo boys two hours to herd cattle in the pasture.', isCorrect: true },
+      { text: 'Every afternoon, it take the buffalo boys two hours herding cattle in the pasture.', isCorrect: false },
+      { text: 'Every afternoon, it took the buffalo boys two hour to herd cattle on the pasture.', isCorrect: false },
+      { text: 'Every afternoon, it takes the buffalo boys two hours herd cattle in the pasture.', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 15 (thói quen hiện tại): It takes + sb + time + to V</strong> (<em>it takes the buffalo boys two hours to herd...</em>).'
+  },
+  {
+    id: 'en_ck1_writing_106',
+    exKey: 'writing_part4_15structs',
+    exTitle: 'Part IV: Luyện nhớ 15 cấu trúc trọng tâm (30 câu)',
+    questionText: '106. (Cấu trúc 15: It took sb + time + to V • Unit 4) Write a complete sentence from the prompts:<br><em>“Last week, / it / take / artisans / five days / weave / this colourful costume.”</em>',
+    options: [
+      { text: 'Last week, it took the artisans five days to weave this colourful costume.', isCorrect: true },
+      { text: 'Last week, it takes the artisans five days to weave this colourful costume.', isCorrect: false },
+      { text: 'Last week, it took the artisans five days weaving this colourful costume.', isCorrect: false },
+      { text: 'Last week, it took the artisans five day to weaving this colourful costume.', isCorrect: false }
+    ],
+    explanation: '<strong>Cấu trúc 15 (quá khứ đơn - Last week): It took + sb + time + to V</strong> (<em>it took the artisans five days to weave...</em>).'
   }
 );

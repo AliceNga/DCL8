@@ -58,7 +58,7 @@
   <script src="data/tienganh.js?v=2.2.0"></script>
   <script src="data/tienganh_ck1.js?v=1.0.1"></script>
   <script src="data/tienganh_ck1_exam.js?v=1.1.0"></script>
-  <script src="data/tienganh_ck1_writing_exam.js?v=1.2.0"></script>
+  <script src="data/tienganh_ck1_writing_exam.js?v=1.3.0"></script>
   <script src="data/tienganh_unit1_sgk.js?v=1.0.3"></script>
   <script src="data/tienganh_unit2_sgk.js?v=1.0.0"></script>
   <script src="data/tienganh_unit3_sgk.js?v=1.0.0"></script>
@@ -221,7 +221,7 @@
             </button>
             <button onclick="selectSubject('en_final_k1_writing'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-fuchsia-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
               <span class="w-8 h-8 rounded-lg bg-fuchsia-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black shadow-xs">WRT</span>
-              <div><div class="text-fuchsia-950 font-black">Đề Thi Writing Cuối Kì 1: Tiếng Anh 8</div><div class="text-[10px] text-slate-500 font-normal">76 câu (15 cấu trúc + Practice Writing 2 + Bẫy ngữ pháp)</div></div>
+              <div><div class="text-fuchsia-950 font-black">Đề Thi Writing Cuối Kì 1: Tiếng Anh 8</div><div class="text-[10px] text-slate-500 font-normal">106 câu (15 cấu trúc + 30 câu luyện Units 1–5 + Practice 2)</div></div>
             </button>
             <div class="px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-slate-400 mt-1">
               Đề Cương 9 Môn Học (THCS Nghĩa Tân)
@@ -503,7 +503,7 @@
                 ✍️
               </div>
               <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-fuchsia-50 text-fuchsia-700 border border-fuchsia-200">
-                76 câu • Writing &amp; Practice 2
+                106 câu • Writing &amp; 15 Cấu trúc
               </span>
             </div>
 
@@ -511,7 +511,7 @@
               <div class="text-[11px] font-bold uppercase tracking-wider text-fuchsia-600">Chuyên Đề Writing CK1 • Ms Hoa Mơ + Practice 2</div>
               <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Thi Writing Cuối Kì 1: Tiếng Anh 8</h4>
               <p class="text-xs text-slate-500 mt-1 leading-relaxed">
-                <strong>76 câu tổng hợp trọn vẹn 2 file Writing</strong>: 36 câu theo 15 cấu trúc, biến thể &amp; bẫy ngữ pháp (<em>less/rather than/fond/those/depend on</em>) + trọn bộ <strong>40 câu Practice Writing 2 (Đề 1 &amp; Đề 2)</strong>.
+                <strong>106 câu tổng hợp trọn vẹn 2 file Writing</strong>: 36 câu ngữ pháp trọng tâm, 40 câu <strong>Practice Writing 2</strong> &amp; <strong>30 câu luyện nhớ 15 cấu trúc</strong> dùng từ vựng Units 1–5.
               </p>
             </div>
 
@@ -1290,8 +1290,8 @@
         </button>
         <button onclick="selectSubject('en_final_k1_writing')" class="rounded-2xl border-2 border-fuchsia-200 bg-fuchsia-50/40 p-5 text-left shadow-xs hover:border-fuchsia-500 hover:shadow-md transition">
           <span class="text-[10px] font-bold uppercase tracking-wide text-fuchsia-700">Chuyên đề Writing CK1 • 15 cấu trúc &amp; Practice 2</span>
-          <h4 class="mt-2 font-extrabold text-slate-900">Đề Thi Writing Cuối Kì 1: Tiếng Anh 8 (76 câu)</h4>
-          <p class="mt-2 text-xs leading-relaxed text-slate-600">Phủ kín 100% ngữ pháp từ 2 file Writing (36 câu cấu trúc, biến thể, bẫy ngữ pháp + 40 câu Practice Writing 2 Đề 1 &amp; Đề 2).</p>
+          <h4 class="mt-2 font-extrabold text-slate-900">Đề Thi Writing Cuối Kì 1: Tiếng Anh 8 (106 câu)</h4>
+          <p class="mt-2 text-xs leading-relaxed text-slate-600">Phủ kín 100% ngữ pháp từ 2 file Writing (36 câu gốc &amp; bẫy ngữ pháp + 40 câu Practice Writing 2 + 30 câu luyện nhớ 15 cấu trúc với từ vựng Units 1–5).</p>
         </button>
       </div>
     </section>
@@ -2720,7 +2720,7 @@
       en: { title: 'Đề Cương Tiếng Anh 8 (Units 1, 2, 3)', badge: 'Tiếng Anh 8', dataset: ENGLISH_DATABASE, color: 'indigo' },
       en_final_k1: { title: 'Đề Cương Cuối Kì 1 Tiếng Anh 8 (Units 1–5 • THCS Nghĩa Tân)', badge: 'Tiếng Anh 8 • Cuối kì 1', dataset: ENGLISH_CK1_DATABASE, color: 'indigo' },
       en_final_k1_exam: { title: 'Đề Thi Ôn Cuối Kì 1 Tiếng Anh 8 (73 câu • Mini Test A, Q33–40 & Đề HK1 Nghĩa Tân)', badge: 'Tiếng Anh 8 • Đề thi CK1', dataset: ENGLISH_CK1_EXAM_DATABASE, color: 'violet' },
-      en_final_k1_writing: { title: 'Đề Thi Writing Cuối Kì 1 Tiếng Anh 8 (76 câu • 15 cấu trúc, Mẹo ngữ pháp & Practice Writing 2)', badge: 'Tiếng Anh 8 • Writing CK1', dataset: ENGLISH_CK1_WRITING_EXAM_DATABASE, color: 'fuchsia' },
+      en_final_k1_writing: { title: 'Đề Thi Writing Cuối Kì 1 Tiếng Anh 8 (106 câu • 15 cấu trúc, Units 1–5 & Practice Writing 2)', badge: 'Tiếng Anh 8 • Writing CK1', dataset: ENGLISH_CK1_WRITING_EXAM_DATABASE, color: 'fuchsia' },
       en_unit1_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 1: Leisure Time', badge: 'Tiếng Anh 8 • Unit 1', dataset: ENGLISH_UNIT1_SGK_DATABASE, color: 'indigo' },
       en_unit2_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 2: Life in the Countryside', badge: 'Tiếng Anh 8 • Unit 2', dataset: ENGLISH_UNIT2_SGK_DATABASE, color: 'indigo' },
       en_unit3_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 3: Teenagers', badge: 'Tiếng Anh 8 • Unit 3', dataset: ENGLISH_UNIT3_SGK_DATABASE, color: 'indigo' },
