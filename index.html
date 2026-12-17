@@ -57,6 +57,8 @@
   <!-- DỮ LIỆU ĐỀ CƯƠNG 9 MÔN HỌC (DATA MODULES - v2.2.0) -->
   <script src="data/tienganh.js?v=2.2.0"></script>
   <script src="data/tienganh_ck1.js?v=1.0.1"></script>
+  <script src="data/tienganh_ck1_exam.js?v=1.1.0"></script>
+  <script src="data/tienganh_ck1_writing_exam.js?v=1.2.0"></script>
   <script src="data/tienganh_unit1_sgk.js?v=1.0.3"></script>
   <script src="data/tienganh_unit2_sgk.js?v=1.0.0"></script>
   <script src="data/tienganh_unit3_sgk.js?v=1.0.0"></script>
@@ -212,6 +214,14 @@
             <button onclick="selectSubject('tech_final_k1_exam'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-sky-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
               <span class="w-8 h-8 rounded-lg bg-sky-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black shadow-xs">CN</span>
               <div><div class="text-sky-950 font-black">Thi Thử Cuối Kì 1: Công Nghệ 8</div><div class="text-[10px] text-slate-500 font-normal">20 câu mới (16 TN + 1 Đ/S + 3 Tự luận đọc bản vẽ)</div></div>
+            </button>
+            <button onclick="selectSubject('en_final_k1_exam'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-violet-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-8 h-8 rounded-lg bg-violet-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black shadow-xs">ANH</span>
+              <div><div class="text-violet-950 font-black">Đề Thi Tổng Hợp Cuối Kì 1: Tiếng Anh 8</div><div class="text-[10px] text-slate-500 font-normal">73 câu (2 phiếu + Đề HK1 Nghĩa Tân 40 câu • Có loa)</div></div>
+            </button>
+            <button onclick="selectSubject('en_final_k1_writing'); toggleQuickMenu()" class="w-full flex items-center gap-2.5 p-2 rounded-xl hover:bg-fuchsia-50 text-slate-800 text-xs font-bold transition text-left cursor-pointer">
+              <span class="w-8 h-8 rounded-lg bg-fuchsia-600 text-white flex items-center justify-center flex-shrink-0 text-[10px] font-black shadow-xs">WRT</span>
+              <div><div class="text-fuchsia-950 font-black">Đề Thi Writing Cuối Kì 1: Tiếng Anh 8</div><div class="text-[10px] text-slate-500 font-normal">76 câu (15 cấu trúc + Practice Writing 2 + Bẫy ngữ pháp)</div></div>
             </button>
             <div class="px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-slate-400 mt-1">
               Đề Cương 9 Môn Học (THCS Nghĩa Tân)
@@ -443,6 +453,80 @@
               <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Làm Bài
             </button>
             <button onclick="openHistoryModal('app_stats_tieng_anh_ck1', 'Đề Cương Cuối Kì 1 - Tiếng Anh 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ THI TỔNG HỢP CUỐI KÌ 1 TIẾNG ANH 8 (2 ĐỀ MINH HỌA MINI TEST A + REWRITE Q33-40) -->
+        <div class="bg-white rounded-3xl border-2 border-violet-200 hover:border-violet-500 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-violet-600 text-white flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                📝
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-violet-50 text-violet-700 border border-violet-200">
+                <i data-lucide="volume-2" class="w-3 h-3 text-violet-600"></i> 73 câu • Đề HK1 + Mini Test
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-violet-600">Global Success (Units 1–5) • Đề Thi Tổng Hợp</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Thi Ôn Cuối Kì 1: Tiếng Anh 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                <strong>73 câu tổng hợp</strong> gồm 33 câu từ 2 phiếu (Mini Test A &amp; Q33–40) và <strong>40 câu Đề Thi HK1 THCS Nghĩa Tân 2025–2026</strong>: Listening Unit 4 (có audio), Phát âm &amp; Trọng âm (có loa), Ngữ pháp, Giao tiếp, Đọc điền, Biển báo, Đọc hiểu &amp; Viết câu.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-en_final_k1_exam-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-violet-600">Điểm cao</div><div id="dash-en_final_k1_exam-highest" class="text-sm font-extrabold text-violet-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-en_final_k1_exam-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('en_final_k1_exam')" class="flex-1 py-2.5 px-3 rounded-xl bg-violet-600 hover:bg-violet-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Thi Đề Tổng Hợp
+            </button>
+            <button onclick="openHistoryModal('app_stats_tieng_anh_ck1_exam', 'Đề Thi Ôn Cuối Kì 1 - Tiếng Anh 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
+              <i data-lucide="history" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD: ĐỀ THI WRITING CUỐI KÌ 1 TIẾNG ANH 8 (15 CẤU TRÚC & BẪY NGỮ PHÁP - MS HOA MƠ) -->
+        <div class="bg-white rounded-3xl border-2 border-fuchsia-200 hover:border-fuchsia-500 p-6 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+          <div class="space-y-3.5">
+            <div class="flex items-start justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-fuchsia-600 text-white flex items-center justify-center text-xl shadow-xs group-hover:scale-110 transition">
+                ✍️
+              </div>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-fuchsia-50 text-fuchsia-700 border border-fuchsia-200">
+                76 câu • Writing &amp; Practice 2
+              </span>
+            </div>
+
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-fuchsia-600">Chuyên Đề Writing CK1 • Ms Hoa Mơ + Practice 2</div>
+              <h4 class="text-lg font-black text-slate-900 mt-0.5">Đề Thi Writing Cuối Kì 1: Tiếng Anh 8</h4>
+              <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                <strong>76 câu tổng hợp trọn vẹn 2 file Writing</strong>: 36 câu theo 15 cấu trúc, biến thể &amp; bẫy ngữ pháp (<em>less/rather than/fond/those/depend on</em>) + trọn bộ <strong>40 câu Practice Writing 2 (Đề 1 &amp; Đề 2)</strong>.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+              <div><div class="text-[9px] uppercase font-bold text-slate-400">Số lượt</div><div id="dash-en_final_k1_writing-count" class="text-sm font-extrabold text-slate-800">0</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-fuchsia-600">Điểm cao</div><div id="dash-en_final_k1_writing-highest" class="text-sm font-extrabold text-fuchsia-600">--</div></div>
+              <div><div class="text-[9px] uppercase font-bold text-orange-500">Chuỗi 10</div><div id="dash-en_final_k1_writing-streak" class="text-sm font-extrabold text-orange-600">0 🔥</div></div>
+            </div>
+          </div>
+
+          <div class="pt-5 flex items-center gap-2">
+            <button onclick="selectSubject('en_final_k1_writing')" class="flex-1 py-2.5 px-3 rounded-xl bg-fuchsia-600 hover:bg-fuchsia-700 text-white font-bold text-xs shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              <i data-lucide="play" class="w-3.5 h-3.5 fill-white"></i> Vào Thi Writing
+            </button>
+            <button onclick="openHistoryModal('app_stats_tieng_anh_ck1_writing', 'Đề Thi Writing Cuối Kì 1 - Tiếng Anh 8')" title="Xem lịch sử" class="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-600 transition cursor-pointer">
               <i data-lucide="history" class="w-4 h-4"></i>
             </button>
           </div>
@@ -1198,6 +1282,16 @@
           <span class="text-[10px] font-bold uppercase tracking-wide text-violet-700">10T11 • Chủ đề 4</span>
           <h4 class="mt-2 font-extrabold text-slate-900">Ethnic Groups of Viet Nam — Bộ 3</h4>
           <p class="mt-2 text-xs leading-relaxed text-slate-600">Từ vựng, phát âm, ngữ pháp và 110 câu luyện tập nâng cao.</p>
+        </button>
+        <button onclick="selectSubject('en_final_k1_exam')" class="rounded-2xl border-2 border-indigo-200 bg-indigo-50/40 p-5 text-left shadow-xs hover:border-indigo-500 hover:shadow-md transition">
+          <span class="text-[10px] font-bold uppercase tracking-wide text-indigo-700">Global Success • Mini Test A &amp; Đề HK1 Nghĩa Tân</span>
+          <h4 class="mt-2 font-extrabold text-slate-900">Đề Thi Ôn Cuối Kì 1: Tiếng Anh 8 (73 câu)</h4>
+          <p class="mt-2 text-xs leading-relaxed text-slate-600">Đầy đủ 33 câu từ 2 phiếu (Mini Test A, Q33–40) và trọn bộ 40 câu Đề HK1 Nghĩa Tân 2025–2026 (Listening, Phát âm, Ngữ pháp, Biển báo, Đọc hiểu &amp; Ghép câu).</p>
+        </button>
+        <button onclick="selectSubject('en_final_k1_writing')" class="rounded-2xl border-2 border-fuchsia-200 bg-fuchsia-50/40 p-5 text-left shadow-xs hover:border-fuchsia-500 hover:shadow-md transition">
+          <span class="text-[10px] font-bold uppercase tracking-wide text-fuchsia-700">Chuyên đề Writing CK1 • 15 cấu trúc &amp; Practice 2</span>
+          <h4 class="mt-2 font-extrabold text-slate-900">Đề Thi Writing Cuối Kì 1: Tiếng Anh 8 (76 câu)</h4>
+          <p class="mt-2 text-xs leading-relaxed text-slate-600">Phủ kín 100% ngữ pháp từ 2 file Writing (36 câu cấu trúc, biến thể, bẫy ngữ pháp + 40 câu Practice Writing 2 Đề 1 &amp; Đề 2).</p>
         </button>
       </div>
     </section>
@@ -2495,6 +2589,8 @@
     const STORAGE_KEYS = {
       en: 'app_stats_tieng_anh_8',
       en_final_k1: 'app_stats_tieng_anh_ck1',
+      en_final_k1_exam: 'app_stats_tieng_anh_ck1_exam',
+      en_final_k1_writing: 'app_stats_tieng_anh_ck1_writing',
       en_unit1_sgk: 'app_stats_tieng_anh_unit1_sgk',
       en_unit2_sgk: 'app_stats_tieng_anh_unit2_sgk',
       en_unit3_sgk: 'app_stats_tieng_anh_unit3_sgk',
@@ -2578,6 +2674,8 @@
        ========================================================================= */
     var ENGLISH_DATABASE = window.ENGLISH_DATABASE || [];
     var ENGLISH_CK1_DATABASE = window.ENGLISH_CK1_DATABASE || [];
+    var ENGLISH_CK1_EXAM_DATABASE = window.ENGLISH_CK1_EXAM_DATABASE || [];
+    var ENGLISH_CK1_WRITING_EXAM_DATABASE = window.ENGLISH_CK1_WRITING_EXAM_DATABASE || [];
     var ENGLISH_UNIT1_SGK_DATABASE = window.ENGLISH_UNIT1_SGK_DATABASE || [];
     var ENGLISH_UNIT2_SGK_DATABASE = window.ENGLISH_UNIT2_SGK_DATABASE || [];
     var ENGLISH_UNIT3_SGK_DATABASE = window.ENGLISH_UNIT3_SGK_DATABASE || [];
@@ -2621,6 +2719,8 @@
     const SUBJECT_MAP = {
       en: { title: 'Đề Cương Tiếng Anh 8 (Units 1, 2, 3)', badge: 'Tiếng Anh 8', dataset: ENGLISH_DATABASE, color: 'indigo' },
       en_final_k1: { title: 'Đề Cương Cuối Kì 1 Tiếng Anh 8 (Units 1–5 • THCS Nghĩa Tân)', badge: 'Tiếng Anh 8 • Cuối kì 1', dataset: ENGLISH_CK1_DATABASE, color: 'indigo' },
+      en_final_k1_exam: { title: 'Đề Thi Ôn Cuối Kì 1 Tiếng Anh 8 (73 câu • Mini Test A, Q33–40 & Đề HK1 Nghĩa Tân)', badge: 'Tiếng Anh 8 • Đề thi CK1', dataset: ENGLISH_CK1_EXAM_DATABASE, color: 'violet' },
+      en_final_k1_writing: { title: 'Đề Thi Writing Cuối Kì 1 Tiếng Anh 8 (76 câu • 15 cấu trúc, Mẹo ngữ pháp & Practice Writing 2)', badge: 'Tiếng Anh 8 • Writing CK1', dataset: ENGLISH_CK1_WRITING_EXAM_DATABASE, color: 'fuchsia' },
       en_unit1_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 1: Leisure Time', badge: 'Tiếng Anh 8 • Unit 1', dataset: ENGLISH_UNIT1_SGK_DATABASE, color: 'indigo' },
       en_unit2_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 2: Life in the Countryside', badge: 'Tiếng Anh 8 • Unit 2', dataset: ENGLISH_UNIT2_SGK_DATABASE, color: 'indigo' },
       en_unit3_sgk: { title: 'Tiếng Anh 8 • Sách giáo khoa & bài tập • Unit 3: Teenagers', badge: 'Tiếng Anh 8 • Unit 3', dataset: ENGLISH_UNIT3_SGK_DATABASE, color: 'indigo' },
@@ -3008,6 +3108,8 @@
       const datasets = {
         en: window.ENGLISH_DATABASE,
         en_final_k1: window.ENGLISH_CK1_DATABASE,
+        en_final_k1_exam: window.ENGLISH_CK1_EXAM_DATABASE,
+        en_final_k1_writing: window.ENGLISH_CK1_WRITING_EXAM_DATABASE,
         en_unit1_sgk: window.ENGLISH_UNIT1_SGK_DATABASE,
         en_unit2_sgk: window.ENGLISH_UNIT2_SGK_DATABASE,
         en_unit3_sgk: window.ENGLISH_UNIT3_SGK_DATABASE,
@@ -3437,7 +3539,7 @@
         cardBorder = isCorrect ? 'border-emerald-300 ring-1 ring-emerald-200 bg-white' : 'border-rose-300 ring-1 ring-rose-200 bg-white';
       }
 
-      const isLegacyEnglishPronunciation = ['en', 'en_final_k1', 'en_unit1_sgk', 'en_unit2_sgk', 'en_unit3_sgk', 'en_unit4_sgk', 'en_unit5_sgk', 'en_unit6_sgk', 'en_unit7_sgk', 'en_unit8_sgk', 'en_unit9_sgk', 'en_unit10_sgk', 'en_hk1_sgk', 'en_hk2_sgk'].includes(currentSubject) && (q.isAudioQuiz || q.exKey === 'ex1' || q.exKey === 'ex2' || q.exKey === 'phonetics');
+      const isLegacyEnglishPronunciation = ['en', 'en_final_k1', 'en_final_k1_exam', 'en_unit1_sgk', 'en_unit2_sgk', 'en_unit3_sgk', 'en_unit4_sgk', 'en_unit5_sgk', 'en_unit6_sgk', 'en_unit7_sgk', 'en_unit8_sgk', 'en_unit9_sgk', 'en_unit10_sgk', 'en_hk1_sgk', 'en_hk2_sgk'].includes(currentSubject) && (q.isAudioQuiz || q.exKey === 'ex1' || q.exKey === 'ex2' || q.exKey === 'phonetics');
       const isExtraEnglishPronunciation = ['en_extra_u4_test1', 'en_extra_topic4_bo3'].includes(currentSubject)
         && ['phonetics', 'stress'].includes(q.exKey);
       const showOptionAudio = isLegacyEnglishPronunciation || isExtraEnglishPronunciation;
